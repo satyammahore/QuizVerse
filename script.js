@@ -783,10 +783,6 @@ function buildMatchingSection(card, item, expBox) {
   card.appendChild(checkBtn);
 }
 
-/* ---------------- BUTTON LISTENERS ---------------- */
-document.getElementById("comingSoonCard").addEventListener("click", () => {
-  showToast("Physics, Chemistry & Maths December me launch honge! ✨");
-});
 
 btnBackToHome.addEventListener("click", () => {
   state.navStack.pop();
