@@ -44,20 +44,32 @@ html, body {
 
 .bg-layer {
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100lvh; /* Mobile address bar hide/show hone par bhi height fixed rahegi */
   z-index: 0;
   background-color: var(--bg-deep);
   background-image: url("./bg.jpg");
   background-size: cover;
-  background-position: center;
+  background-position: center top;
+  background-repeat: no-repeat;
+  transform: translateZ(0);
+  will-change: transform;
 }
 
 .bg-overlay {
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100lvh;
   z-index: 1;
   background: rgba(11, 6, 22, 0.48);
   backdrop-filter: blur(2px);
+  transform: translateZ(0);
 }
 
 /* ================= FULL-SCREEN VIEWS ================= */
