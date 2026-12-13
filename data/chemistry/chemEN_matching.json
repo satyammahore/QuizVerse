@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Match the Column (Annual Exam 2022-23):",
+    "pairs": [
+      {
+        "left": "Number of moles of solute in 1000 g of solvent",
+        "right": "Molality"
+      },
+      {
+        "left": "Uncertainty Principle",
+        "right": "Heisenberg"
+      },
+      {
+        "left": "General electronic configuration (n − 1)d¹⁻¹⁰ ns¹⁻²",
+        "right": "Transition elements"
+      },
+      {
+        "left": "Covalent bond",
+        "right": "Sharing of electrons"
+      },
+      {
+        "left": "Octahedral",
+        "right": "SF₆"
+      },
+      {
+        "left": "Entropy of the universe",
+        "right": "Is increasing"
+      },
+      {
+        "left": "Victor Meyer's method",
+        "right": "Determination of molecular mass of organic compound"
+      }
+    ],
+    "hint": "Recall the definition of molality, Heisenberg's principle, d-block configuration, and the geometry of SF₆.",
+    "explanation": "Moles of solute in 1000 g solvent = Molality, Uncertainty Principle = Heisenberg, (n−1)d¹⁻¹⁰ns¹⁻² = Transition elements, Covalent bond = Sharing of electrons, Octahedral = SF₆, Entropy of the universe = Is increasing, Victor Meyer's method = Determination of molecular mass of organic compound."
+  },
+  {
+    "id": 2,
+    "question": "Match the Column (Annual Exam 2024-25):",
+    "pairs": [
+      {
+        "left": "Methane",
+        "right": "16"
+      },
+      {
+        "left": "Bromine",
+        "right": "35"
+      },
+      {
+        "left": "ΔH",
+        "right": "Enthalpy change"
+      },
+      {
+        "left": "Bond order",
+        "right": "Number of bonds"
+      },
+      {
+        "left": "Ethyne",
+        "right": "Unsaturated"
+      }
+    ],
+    "hint": "Recall the molecular mass of methane (CH₄), atomic number of bromine (Br), and the nature of ethyne (C₂H₂).",
+    "explanation": "Molecular mass of methane (CH₄) = 16, Atomic number of bromine = 35, ΔH = Enthalpy change, Bond order = Number of bonds between two atoms, and Ethyne is an unsaturated hydrocarbon."
+  },
+  {
+    "id": 3,
+    "question": "Match the Column (Annual Exam 2025-26):",
+    "pairs": [
+      {
+        "left": "Principal quantum number",
+        "right": "Size of orbital"
+      },
+      {
+        "left": "Square planar",
+        "right": "XeF₄"
+      },
+      {
+        "left": "−ΔH",
+        "right": "Exothermic reaction"
+      },
+      {
+        "left": "Au(I)Cl",
+        "right": "Stock notation"
+      },
+      {
+        "left": "Sulphur",
+        "right": "Lassaigne's test"
+      }
+    ],
+    "hint": "Principal quantum number (n) indicates the size of an orbital and XeF₄ has a square planar geometry.",
+    "explanation": "Principal quantum number = Size of orbital, Square planar geometry = XeF₄, Negative ΔH (−ΔH) = Exothermic reaction, Au(I)Cl = Stock notation, and Test for sulphur = Lassaigne's test."
+  },
+  {
+    "id": 4,
+    "question": "Match the Column (Annual Exam 2023-24):",
+    "pairs": [
+      {
+        "left": "Molarity",
+        "right": "mol L⁻¹"
+      },
+      {
+        "left": "Entropy",
+        "right": "ΔS = q(rev) / T"
+      },
+      {
+        "left": "₃₅Br⁸⁰",
+        "right": "45 neutrons"
+      },
+      {
+        "left": "Cyclopropane",
+        "right": "△ (Triangular ring structure)"
+      },
+      {
+        "left": "SF₆",
+        "right": "Octahedral"
+      }
+    ],
+    "hint": "Recall the unit of molarity (mol/L) and calculate the number of neutrons in ₃₅Br⁸⁰ (80 − 35).",
+    "explanation": "Unit of molarity = mol L⁻¹, Entropy change ΔS = q(rev)/T, Neutrons in ₃₅Br⁸⁰ = 80 − 35 = 45, Structure of cyclopropane = Triangular ring (△), and SF₆ = Octahedral."
+  },
+  {
+    "id": 5,
+    "question": "Match the Column (Annual Exam 2021-22):",
+    "pairs": [
+      {
+        "left": "Father of modern chemistry",
+        "right": "Lavoisier"
+      },
+      {
+        "left": "Magnetic quantum number",
+        "right": "Orientation"
+      },
+      {
+        "left": "Strongest oxidising agent",
+        "right": "Fluorine"
+      },
+      {
+        "left": "Heavy water is used",
+        "right": "In nuclear reactor"
+      },
+      {
+        "left": "Alkali metals",
+        "right": "Strong reducing agents"
+      },
+      {
+        "left": "Geometrical isomerism",
+        "right": "But-2-ene"
+      },
+      {
+        "left": "Isomer of propanal",
+        "right": "Acetone"
+      }
+    ],
+    "hint": "Magnetic quantum number (m) shows spatial orientation and propanal (C₃H₆O) is a functional isomer of acetone.",
+    "explanation": "Father of modern chemistry = Lavoisier, Magnetic quantum number = Orientation, Strongest oxidising agent = Fluorine, Heavy water (D₂O) = Moderator in nuclear reactor, Alkali metals = Strong reducing agents, Geometrical isomerism = But-2-ene, Isomer of propanal = Acetone."
+  },
+  {
+    "id": 6,
+    "question": "Match the Column (Half-Yearly Exam 2025-26):",
+    "pairs": [
+      {
+        "left": "Atomic mass",
+        "right": "₆C¹²"
+      },
+      {
+        "left": "'p' block",
+        "right": "₇N¹⁴"
+      },
+      {
+        "left": "Born-Haber cycle",
+        "right": "Lattice energy of NaCl"
+      },
+      {
+        "left": "C₃H₆",
+        "right": "Alkene"
+      },
+      {
+        "left": "C₃H₈",
+        "right": "Alkane"
+      }
+    ],
+    "hint": "Carbon-12 (₆C¹²) is the standard for atomic mass and nitrogen (₇N¹⁴) is a p-block element.",
+    "explanation": "Standard for atomic mass = ₆C¹², p-block element = ₇N¹⁴, Born-Haber cycle = Determination of lattice energy of NaCl, C₃H₆ (propene) = Alkene, and C₃H₈ (propane) = Alkane."
+  },
+  {
+    "id": 7,
+    "question": "Match the Column (Half-Yearly Exam 2024-25 — Set A):",
+    "pairs": [
+      {
+        "left": "Chromatography",
+        "right": "Purification"
+      },
+      {
+        "left": "Liebig's method",
+        "right": "Estimation of C and H"
+      },
+      {
+        "left": "Chlorofluorocarbon",
+        "right": "Refrigerant"
+      },
+      {
+        "left": "Polymerisation",
+        "right": "Polythene"
+      },
+      {
+        "left": "Homolytic fission",
+        "right": "Free radical"
+      }
+    ],
+    "hint": "Liebig's combustion method estimates carbon and hydrogen, and homolytic cleavage produces free radicals.",
+    "explanation": "Chromatography = Purification and separation of mixtures, Liebig's method = Estimation of C and H, Chlorofluorocarbon (CFC) = Refrigerant, Polymerisation of ethene = Polythene, and Homolytic fission = Free radical."
+  },
+  {
+    "id": 8,
+    "question": "Match the Column (Half-Yearly Exam 2024-25 — Set B):",
+    "pairs": [
+      {
+        "left": "Neoprene",
+        "right": "Synthetic rubber"
+      },
+      {
+        "left": "Alkaline KMnO₄",
+        "right": "Baeyer's reagent"
+      },
+      {
+        "left": "Carius method",
+        "right": "Estimation of halogens"
+      },
+      {
+        "left": "Paper chromatography",
+        "right": "Partition chromatography"
+      },
+      {
+        "left": "•CH₃",
+        "right": "Free radical"
+      }
+    ],
+    "hint": "Cold dilute alkaline KMnO₄ solution is called Baeyer's reagent and neoprene is a synthetic polymer of chloroprene.",
+    "explanation": "Neoprene = Synthetic rubber, Alkaline KMnO₄ = Baeyer's reagent, Carius method = Estimation of halogens, Paper chromatography = Partition chromatography, and •CH₃ = Methyl free radical."
+  }
+]

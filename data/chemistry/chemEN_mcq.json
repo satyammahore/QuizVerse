@@ -1,0 +1,2296 @@
+[
+  {
+    "id": 1,
+    "tag": "MCQ",
+    "question": "The empirical formula of a compound is CH₂. Its gram molecular mass is 42 g. Its molecular formula will be —",
+    "options": [
+      "CH₄",
+      "C₂H₂",
+      "C₃H₆",
+      "C₃H₈"
+    ],
+    "answer": 2,
+    "hint": "Calculate n = Molecular mass / Empirical formula mass (mass of CH₂ = 12 + 2 = 14).",
+    "explanation": "Empirical formula mass of CH₂ = 14. Thus, n = 42 / 14 = 3. Molecular formula = (CH₂)₃ = C₃H₆."
+  },
+  {
+    "id": 2,
+    "tag": "MCQ",
+    "question": "Which of the following is an amphoteric oxide?",
+    "options": [
+      "MgO",
+      "Al₂O₃",
+      "K₂O",
+      "CuO"
+    ],
+    "answer": 1,
+    "hint": "Identify the oxide that reacts with both acids and bases.",
+    "explanation": "Aluminium oxide (Al₂O₃) exhibits both acidic and basic properties, making it an amphoteric oxide."
+  },
+  {
+    "id": 3,
+    "tag": "MCQ",
+    "question": "The electronic configuration of metal M is 2, 8, 8, 2. The formula of its oxide will be —",
+    "options": [
+      "M₂O",
+      "MO",
+      "M₂O₃",
+      "MO₂"
+    ],
+    "answer": 1,
+    "hint": "With 2 valence electrons in the outermost shell, metal M has a valency of +2.",
+    "explanation": "The valency of M is +2 (M²⁺) and that of oxygen is −2 (O²⁻), so the formula of its oxide is MO."
+  },
+  {
+    "id": 4,
+    "tag": "MCQ",
+    "question": "Which of the following thermodynamic functions is a state function?",
+    "options": [
+      "Work",
+      "Heat",
+      "Work + Heat",
+      "Force"
+    ],
+    "answer": 2,
+    "hint": "Recall the First Law of Thermodynamics: ΔU = q + w.",
+    "explanation": "Work (w) and heat (q) are path functions, whereas their sum (q + w = ΔU, change in internal energy) is a state function."
+  },
+  {
+    "id": 5,
+    "tag": "MCQ",
+    "question": "An element can exhibit +3 and +5 oxidation states; its atomic number will be —",
+    "options": [
+      "13",
+      "15",
+      "31",
+      "30"
+    ],
+    "answer": 1,
+    "hint": "Elements of Group 15 (Nitrogen family) commonly exhibit +3 and +5 oxidation states.",
+    "explanation": "Atomic number 15 belongs to Phosphorus (P), with configuration 2, 8, 5, which shows +3 and +5 oxidation states."
+  },
+  {
+    "id": 6,
+    "tag": "MCQ",
+    "question": "The IUPAC name of the compound CH₃–CO–CH₃ is —",
+    "options": [
+      "Acetone",
+      "Propanal",
+      "Propanone",
+      "Butanone"
+    ],
+    "answer": 2,
+    "hint": "A 3-carbon chain containing a ketone group (–CO–) takes the suffix '-one'.",
+    "explanation": "CH₃–CO–CH₃ has a 3-carbon chain with a ketone group at C-2, so its IUPAC name is Propanone."
+  },
+  {
+    "id": 7,
+    "tag": "MCQ",
+    "question": "Heating a mixture of sodium benzoate and soda lime produces —",
+    "options": [
+      "Sodium benzoate",
+      "Methane",
+      "Benzene",
+      "Calcium benzoate"
+    ],
+    "answer": 2,
+    "hint": "This is a decarboxylation reaction in which Na₂CO₃ is eliminated.",
+    "explanation": "C₆H₅COONa + NaOH —(CaO, Δ)→ C₆H₆ (Benzene) + Na₂CO₃."
+  },
+  {
+    "id": 8,
+    "tag": "Fill in the Blanks",
+    "question": "The number of molecules in 22.4 litres of hydrogen gas at S.T.P. is ______.",
+    "options": [
+      "6.022 × 10²³",
+      "3.011 × 10²³",
+      "6.022 × 10²²",
+      "1.204 × 10²⁴"
+    ],
+    "answer": 0,
+    "hint": "22.4 litres of any ideal gas at S.T.P. corresponds to 1 mole.",
+    "explanation": "1 mole of a gas contains Avogadro's number of molecules, i.e., 6.022 × 10²³ molecules."
+  },
+  {
+    "id": 9,
+    "tag": "Fill in the Blanks",
+    "question": "Between Na metal and Na⁺ ion, fewer electrons are present in ______.",
+    "options": [
+      "Na metal",
+      "Na⁺ ion",
+      "Equal in both",
+      "Cannot be determined"
+    ],
+    "answer": 1,
+    "hint": "A cation is formed when a neutral atom loses electrons.",
+    "explanation": "A neutral Na atom has 11 electrons, whereas after losing 1 electron, the Na⁺ ion has only 10 electrons."
+  },
+  {
+    "id": 10,
+    "tag": "Fill in the Blanks",
+    "question": "Ionic compounds are generally ______ in water.",
+    "options": [
+      "Insoluble",
+      "Soluble",
+      "Sublimable",
+      "Inert"
+    ],
+    "answer": 1,
+    "hint": "Water is a polar solvent with a high dielectric constant.",
+    "explanation": "Due to their polar nature and high hydration energy, ionic compounds are generally soluble in water."
+  },
+  {
+    "id": 11,
+    "tag": "Fill in the Blanks",
+    "question": "The unit of entropy is ______.",
+    "options": [
+      "J mol⁻¹",
+      "J K⁻¹ mol⁻¹",
+      "N m⁻²",
+      "cal g⁻¹"
+    ],
+    "answer": 1,
+    "hint": "Derive the unit from ΔS = q / T (Heat / Temperature × mole).",
+    "explanation": "The SI unit of molar entropy is joule per kelvin per mole (J K⁻¹ mol⁻¹)."
+  },
+  {
+    "id": 12,
+    "tag": "Fill in the Blanks",
+    "question": "The concept of pH scale was introduced by ______.",
+    "options": [
+      "Arrhenius",
+      "Sorensen",
+      "Lewis",
+      "Bronsted"
+    ],
+    "answer": 1,
+    "hint": "A Danish chemist introduced this scale in 1909 to express hydrogen ion concentration.",
+    "explanation": "The concept of the pH scale was proposed by S.P.L. Sorensen in 1909."
+  },
+  {
+    "id": 13,
+    "tag": "Fill in the Blanks",
+    "question": "In the IUPAC priority order, '-yne' comes ______ '-ene'.",
+    "options": [
+      "Before (above)",
+      "After (below)",
+      "At the same position",
+      "Nowhere"
+    ],
+    "answer": 1,
+    "hint": "In IUPAC nomenclature, a double bond (-ene) is given higher priority than a triple bond (-yne).",
+    "explanation": "In the functional group priority order, double bond (-ene) ranks above triple bond (-yne), so '-yne' comes after (below) '-ene'."
+  },
+  {
+    "id": 14,
+    "tag": "Fill in the Blanks",
+    "question": "In the reaction with ammoniacal silver nitrate, acetylene exhibits ______ character.",
+    "options": [
+      "Basic",
+      "Acidic",
+      "Neutral",
+      "Amphoteric"
+    ],
+    "answer": 1,
+    "hint": "Due to sp-hybridised carbon being more electronegative, acetylene can release H⁺ ions.",
+    "explanation": "Acetylene (HC≡CH) reacts with ammoniacal silver nitrate to form a white precipitate of silver acetylide, showing its acidic character."
+  },
+  {
+    "id": 15,
+    "tag": "One Word / Sentence",
+    "question": "Write the value of e/m for the particles present in cathode rays.",
+    "options": [
+      "1.7588 × 10¹¹ C kg⁻¹",
+      "9.109 × 10⁻³¹ C kg⁻¹",
+      "1.602 × 10⁻¹⁹ C kg⁻¹",
+      "6.022 × 10²³ C kg⁻¹"
+    ],
+    "answer": 0,
+    "hint": "Recall the charge-to-mass ratio of an electron determined by J.J. Thomson.",
+    "explanation": "The specific charge (e/m) for cathode ray particles (electrons) is 1.7588 × 10¹¹ C kg⁻¹ (or 1.76 × 10⁸ C g⁻¹)."
+  },
+  {
+    "id": 16,
+    "tag": "One Word / Sentence",
+    "question": "What is the effect on valency on moving down a group in the periodic table?",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Remains unchanged (same)",
+      "Becomes zero"
+    ],
+    "answer": 2,
+    "hint": "All elements in the same group have the same number of valence electrons.",
+    "explanation": "On moving down a group in the periodic table, the number of valence electrons remains the same, so valency remains unchanged."
+  },
+  {
+    "id": 17,
+    "tag": "One Word / Sentence",
+    "question": "How many sigma bonds and how many pi bonds are present in a benzene molecule?",
+    "options": [
+      "6 sigma and 6 pi bonds",
+      "12 sigma and 3 pi bonds",
+      "9 sigma and 3 pi bonds",
+      "12 sigma and 6 pi bonds"
+    ],
+    "answer": 1,
+    "hint": "Benzene (C₆H₆) has 6 C–H single bonds, 6 C–C sigma bonds, and 3 alternating C=C pi bonds.",
+    "explanation": "A molecule of benzene (C₆H₆) contains 12 sigma (σ) bonds and 3 pi (π) bonds."
+  },
+  {
+    "id": 18,
+    "tag": "One Word / Sentence",
+    "question": "1 calorie is equal to how many joules?",
+    "options": [
+      "4.184 joules",
+      "1.602 joules",
+      "8.314 joules",
+      "9.8 joules"
+    ],
+    "answer": 0,
+    "hint": "Recall the mechanical equivalent of heat.",
+    "explanation": "1 calorie = 4.184 joules (approximately 4.2 joules)."
+  },
+  {
+    "id": 19,
+    "tag": "One Word / Sentence",
+    "question": "Write the Henderson equation for an acidic buffer solution.",
+    "options": [
+      "pH = pKa + log([Salt] / [Acid])",
+      "pH = pKa − log([Salt] / [Acid])",
+      "pH = −log[H⁺]",
+      "pOH = pKa + log([Acid] / [Salt])"
+    ],
+    "answer": 0,
+    "hint": "Recall the formula for calculating the pH of a buffer made of a weak acid and its salt.",
+    "explanation": "According to the Henderson-Hasselbalch equation, for an acidic buffer: pH = pKa + log([Salt] / [Acid])."
+  },
+  {
+    "id": 20,
+    "tag": "One Word / Sentence",
+    "question": "On which principle is paper chromatography based?",
+    "options": [
+      "Partition (Distribution) law",
+      "Law of conservation of mass",
+      "Raoult's law",
+      "Henry's law"
+    ],
+    "answer": 0,
+    "hint": "Components are distributed between a stationary phase (water trapped in paper) and a mobile phase.",
+    "explanation": "Paper chromatography is based on the principle of partition (distribution) chromatography."
+  },
+  {
+    "id": 21,
+    "tag": "One Word / Sentence",
+    "question": "Name the best reagent to distinguish between propene and propyne.",
+    "options": [
+      "Ammoniacal silver nitrate (Tollens' reagent)",
+      "Alkaline KMnO₄",
+      "Bromine water",
+      "Concentrated H₂SO₄"
+    ],
+    "answer": 0,
+    "hint": "Propyne has a terminal acidic hydrogen (≡C–H), whereas propene does not.",
+    "explanation": "Ammoniacal silver nitrate (Tollens' reagent) or ammoniacal cuprous chloride forms a precipitate with propyne, but does not react with propene."
+  },
+  {
+    "id": 22,
+    "tag": "MCQ",
+    "question": "The empirical formula of glucose is —",
+    "options": [
+      "C₆H₁₂O₆",
+      "CHO",
+      "CH₂O",
+      "C₂H₄O₂"
+    ],
+    "answer": 2,
+    "hint": "Find the simplest whole-number ratio of C, H, and O atoms in glucose (6 : 12 : 6).",
+    "explanation": "In C₆H₁₂O₆, the simplest ratio of atoms is 1 : 2 : 1, so its empirical formula is CH₂O."
+  },
+  {
+    "id": 23,
+    "tag": "MCQ",
+    "question": "Principal quantum number represents —",
+    "options": [
+      "Shell (Orbit)",
+      "Orbital",
+      "Shape of orbital",
+      "Spin of electron"
+    ],
+    "answer": 0,
+    "hint": "Quantum number 'n' denotes the main energy level.",
+    "explanation": "The principal quantum number (n) represents the main energy shell or orbit and determines its size."
+  },
+  {
+    "id": 24,
+    "tag": "MCQ",
+    "question": "The shape of a CH₄ molecule is —",
+    "options": [
+      "Trigonal",
+      "Bent structure",
+      "Tetrahedral",
+      "Linear"
+    ],
+    "answer": 2,
+    "hint": "In methane, carbon is sp³ hybridised with four bond pairs and bond angles of 109.5°.",
+    "explanation": "Due to sp³ hybridisation and four bond pairs, the CH₄ molecule has a tetrahedral geometry."
+  },
+  {
+    "id": 25,
+    "tag": "MCQ",
+    "question": "Enthalpy of fusion is represented by —",
+    "options": [
+      "H₂O(s) → H₂O(l)",
+      "H₂O(l) → H₂O(g)",
+      "H₂O(s) → H₂O(g)",
+      "H₂O(l) → H₂O(s)"
+    ],
+    "answer": 0,
+    "hint": "Fusion refers to melting, i.e., transition from solid to liquid state.",
+    "explanation": "The enthalpy change accompanying the melting of 1 mole of a solid substance into liquid at its melting point (H₂O(s) → H₂O(l)) is called enthalpy of fusion."
+  },
+  {
+    "id": 26,
+    "tag": "MCQ",
+    "question": "Halogens are estimated by —",
+    "options": [
+      "Carius method",
+      "Dumas method",
+      "Lassaigne's test",
+      "Kjeldahl method"
+    ],
+    "answer": 0,
+    "hint": "In this method, an organic compound is heated with fuming HNO₃ in the presence of AgNO₃.",
+    "explanation": "The Carius method is used for the quantitative estimation of halogens (Cl, Br, I) in organic compounds."
+  },
+  {
+    "id": 27,
+    "tag": "MCQ",
+    "question": "The basic formula for aromaticity is —",
+    "options": [
+      "(4n + 4)π electrons",
+      "(4n + 2)π electrons",
+      "(2n + 2)π electrons",
+      "(3n + 2)π electrons"
+    ],
+    "answer": 1,
+    "hint": "Recall Hückel's rule of aromaticity.",
+    "explanation": "According to Hückel's rule, a cyclic, planar, conjugated system is aromatic if it contains (4n + 2)π delocalised electrons."
+  },
+  {
+    "id": 28,
+    "tag": "Fill in the Blanks",
+    "question": "The author of 'Ras-Ratnakar' is ______.",
+    "options": [
+      "Nagarjuna",
+      "Kanada",
+      "Charaka",
+      "Sushruta"
+    ],
+    "answer": 0,
+    "hint": "Ancient Indian chemist who wrote extensively on mercury compounds.",
+    "explanation": "'Ras-Ratnakar' was authored by the renowned ancient Indian chemist Acharya Nagarjuna."
+  },
+  {
+    "id": 29,
+    "tag": "Fill in the Blanks",
+    "question": "The most electropositive element is ______.",
+    "options": [
+      "Fluorine (F)",
+      "Caesium (Cs)",
+      "Sodium (Na)",
+      "Helium (He)"
+    ],
+    "answer": 1,
+    "hint": "The non-radioactive alkali metal at the bottom-left of the periodic table loses electrons most easily.",
+    "explanation": "Due to its lowest ionisation enthalpy, Caesium (Cs) is the most electropositive stable element."
+  },
+  {
+    "id": 30,
+    "tag": "Fill in the Blanks",
+    "question": "Solubility of alcohol in water is due to ______ bond.",
+    "options": [
+      "Ionic bond",
+      "Hydrogen bond",
+      "Metallic bond",
+      "Coordinate bond"
+    ],
+    "answer": 1,
+    "hint": "Attractive interaction between the –OH group of alcohol and H₂O molecules.",
+    "explanation": "Alcohol molecules form intermolecular hydrogen bonds with water molecules, making them soluble in water."
+  },
+  {
+    "id": 31,
+    "tag": "Fill in the Blanks",
+    "question": "Zn(s) → Zn²⁺(aq) + 2e⁻ is an example of ______ reaction.",
+    "options": [
+      "Oxidation",
+      "Reduction",
+      "Neutralisation",
+      "Decomposition"
+    ],
+    "answer": 0,
+    "hint": "Here, a zinc atom is losing two electrons.",
+    "explanation": "Loss of electrons (or an increase in oxidation state) is called an oxidation reaction."
+  },
+  {
+    "id": 32,
+    "tag": "Fill in the Blanks",
+    "question": "Reaction intermediates carrying a lone pair of electrons and negative charge are called ______.",
+    "options": [
+      "Carbocation",
+      "Carbanion",
+      "Free radical",
+      "Electrophile"
+    ],
+    "answer": 1,
+    "hint": "Heterolytic cleavage can leave a carbon atom with an unshared electron pair and negative charge.",
+    "explanation": "Reaction intermediates in which carbon possesses an unshared pair of electrons and carries a negative charge are called carbanions."
+  },
+  {
+    "id": 33,
+    "tag": "Fill in the Blanks",
+    "question": "The IUPAC name of CH₂=CH–CH=CH₂ is ______.",
+    "options": [
+      "But-1-ene",
+      "Buta-1,3-diene",
+      "But-2-ene",
+      "Buta-1,2-diene"
+    ],
+    "answer": 1,
+    "hint": "A 4-carbon chain with two double bonds at positions 1 and 3.",
+    "explanation": "CH₂=CH–CH=CH₂ has 4 carbons and two double bonds at C-1 and C-3, so its IUPAC name is Buta-1,3-diene."
+  },
+  {
+    "id": 34,
+    "tag": "True / False",
+    "question": "Atomic size increases on moving from left to right in a period.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Effective nuclear charge increases across a period from left to right.",
+    "explanation": "As effective nuclear charge increases from left to right in a period, valence electrons are pulled closer to the nucleus, so atomic size decreases. The statement is False."
+  },
+  {
+    "id": 35,
+    "tag": "True / False",
+    "question": "At absolute zero temperature, the entropy of a perfectly crystalline substance is zero.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Recall the Third Law of Thermodynamics.",
+    "explanation": "According to the Third Law of Thermodynamics, the entropy of a pure, perfectly crystalline substance approaches zero at absolute zero (0 K). The statement is True."
+  },
+  {
+    "id": 36,
+    "tag": "True / False",
+    "question": "In N₂(g) + 3H₂(g) ⇌ 2NH₃(g), reactants and products are in heterogeneous equilibrium.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Check the physical state (g - gas) of all reactants and products.",
+    "explanation": "Since all reactants and products exist in the same gaseous phase, this is a homogeneous equilibrium, not heterogeneous. The statement is False."
+  },
+  {
+    "id": 37,
+    "tag": "True / False",
+    "question": "Decrease in the oxidation state of an element is called reduction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Gaining electrons lowers the oxidation number of a species.",
+    "explanation": "When an atom or ion gains electrons, its oxidation number decreases; this process is called reduction. The statement is True."
+  },
+  {
+    "id": 38,
+    "tag": "True / False",
+    "question": "Benzene + CH₃Cl —(anhydrous AlCl₃)→ Toluene + HCl is Friedel-Crafts acylation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Here an alkyl group (–CH₃) is introduced, not an acyl group (–COCH₃).",
+    "explanation": "The reaction of benzene with an alkyl halide (CH₃Cl) in the presence of anhydrous AlCl₃ to form toluene is Friedel-Crafts alkylation, not acylation. The statement is False."
+  },
+  {
+    "id": 39,
+    "tag": "True / False",
+    "question": "Chromatography is a method used to separate a mixture into its components.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Recall the modern technique used for separation and purification of mixtures.",
+    "explanation": "Chromatography is an important technique used to separate, purify, and identify the components of a mixture. The statement is True."
+  },
+  {
+    "id": 40,
+    "tag": "One Word / Sentence",
+    "question": "Define an orbital.",
+    "options": [
+      "The three-dimensional region around the nucleus where the probability of finding an electron is maximum",
+      "A fixed circular path around the nucleus in which an electron revolves",
+      "The positively charged central core of an atom",
+      "The transfer of electrons between two atoms"
+    ],
+    "answer": 0,
+    "hint": "According to the quantum mechanical model, what is the region of maximum electron probability called?",
+    "explanation": "An orbital is the three-dimensional region around the nucleus where the probability of finding an electron is maximum (90–95%)."
+  },
+  {
+    "id": 41,
+    "tag": "One Word / Sentence",
+    "question": "Write the general electronic configuration of p-block elements (except Helium).",
+    "options": [
+      "ns¹⁻²",
+      "ns² np¹⁻⁶",
+      "(n − 1)d¹⁻¹⁰ ns¹⁻²",
+      "(n − 2)f¹⁻¹⁴ (n − 1)d⁰⁻¹ ns²"
+    ],
+    "answer": 1,
+    "hint": "The p-subshell can accommodate from 1 to 6 electrons.",
+    "explanation": "The general outer electronic configuration of p-block elements is ns² np¹⁻⁶ (Helium 1s² is an exception)."
+  },
+  {
+    "id": 42,
+    "tag": "One Word / Sentence",
+    "question": "Write the mathematical expression for the First Law of Thermodynamics.",
+    "options": [
+      "ΔU = q + w",
+      "ΔG = ΔH − TΔS",
+      "PV = nRT",
+      "ΔS = q / T"
+    ],
+    "answer": 0,
+    "hint": "Relate change in internal energy (ΔU), heat (q), and work (w).",
+    "explanation": "The mathematical expression for the First Law of Thermodynamics is ΔU = q + w."
+  },
+  {
+    "id": 43,
+    "tag": "One Word / Sentence",
+    "question": "State Henry's law for equilibrium.",
+    "options": [
+      "At constant temperature, the mole fraction of a gas dissolved in a solvent is proportional to its partial pressure (p = K_H · x)",
+      "At constant temperature, the volume of a gas is inversely proportional to pressure",
+      "The vapour pressure of a solution is proportional to the mole fraction of solute",
+      "At constant pressure, the volume of a gas is proportional to absolute temperature"
+    ],
+    "answer": 0,
+    "hint": "Recall the relation between gas solubility in a liquid and partial pressure (p = K_H · x).",
+    "explanation": "Henry's law states that at constant temperature, the solubility (mole fraction) of a gas in a liquid is directly proportional to the partial pressure of the gas above the solution: p = K_H · x."
+  },
+  {
+    "id": 44,
+    "tag": "One Word / Sentence",
+    "question": "Name the chemical reaction: R–COOH + NaOH —(CaO, Δ)→ R–H + Na₂CO₃.",
+    "options": [
+      "Decarboxylation reaction",
+      "Wurtz reaction",
+      "Kolbe's electrolysis",
+      "Hydrogenation reaction"
+    ],
+    "answer": 0,
+    "hint": "In this reaction, CO₂ is eliminated as Na₂CO₃ from a carboxylic acid salt.",
+    "explanation": "Elimination of carbon dioxide from a carboxylic acid upon heating with soda lime (NaOH + CaO) is called decarboxylation."
+  },
+  {
+    "id": 45,
+    "tag": "MCQ",
+    "question": "The SI unit of time is —",
+    "options": [
+      "Second",
+      "Ampere",
+      "Kelvin",
+      "Metre"
+    ],
+    "answer": 0,
+    "hint": "Identify the base SI unit for time among the seven fundamental units.",
+    "explanation": "In the International System of Units (SI), the base unit of time is the second (s)."
+  },
+  {
+    "id": 46,
+    "tag": "MCQ",
+    "question": "The metal used in Rutherford's atomic model experiment is —",
+    "options": [
+      "Gold",
+      "Silver",
+      "Copper",
+      "Iron"
+    ],
+    "answer": 0,
+    "hint": "Being extremely malleable, this metal could be beaten into a very thin foil.",
+    "explanation": "Rutherford used an extremely thin foil of gold in his α-particle scattering experiment."
+  },
+  {
+    "id": 47,
+    "tag": "MCQ",
+    "question": "The propounder of the 'Law of Triads' is —",
+    "options": [
+      "Dobereiner",
+      "Newlands",
+      "Mendeleev",
+      "Lothar Meyer"
+    ],
+    "answer": 0,
+    "hint": "He grouped elements with similar properties into sets of three.",
+    "explanation": "The Law of Triads for classifying elements was proposed by the German chemist Johann Dobereiner."
+  },
+  {
+    "id": 48,
+    "tag": "MCQ",
+    "question": "Exchange of both energy and matter between system and surroundings can take place in —",
+    "options": [
+      "Isolated system",
+      "Closed system",
+      "Open system",
+      "Adiabatic process"
+    ],
+    "answer": 2,
+    "hint": "Boiling water in an open vessel is a classic example of this system.",
+    "explanation": "In an open system, both energy and matter can be exchanged between the system and its surroundings."
+  },
+  {
+    "id": 49,
+    "tag": "MCQ",
+    "question": "A solution having a pH value less than 7 is —",
+    "options": [
+      "Basic",
+      "Acidic",
+      "Saline",
+      "Neutral"
+    ],
+    "answer": 1,
+    "hint": "Pure neutral water has a pH of 7 at 25°C.",
+    "explanation": "An aqueous solution with a pH value less than 7 is acidic in nature."
+  },
+  {
+    "id": 50,
+    "tag": "MCQ",
+    "question": "The state of hybridisation in CH₃Cl is —",
+    "options": [
+      "sp³, sp²",
+      "sp³, sp",
+      "sp²",
+      "sp³"
+    ],
+    "answer": 3,
+    "hint": "In chloromethane, the carbon atom forms four single sigma bonds.",
+    "explanation": "In CH₃Cl, the central carbon atom forms four single sigma bonds and is therefore sp³ hybridised."
+  },
+  {
+    "id": 51,
+    "tag": "Fill in the Blanks",
+    "question": "The number of significant figures in 2.005 is ______.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "hint": "All zeros between two non-zero digits are significant.",
+    "explanation": "In 2.005, both zeros lie between the non-zero digits 2 and 5, so there are 4 significant figures."
+  },
+  {
+    "id": 52,
+    "tag": "Fill in the Blanks",
+    "question": "Properties that do not depend on the quantity or size of matter present in the system are called ______ properties.",
+    "options": [
+      "Extensive",
+      "Intensive",
+      "Chemical",
+      "Colligative"
+    ],
+    "answer": 1,
+    "hint": "Examples include temperature, pressure, and density.",
+    "explanation": "Thermodynamic properties that are independent of the amount or size of matter (e.g., temperature, density) are called intensive properties."
+  },
+  {
+    "id": 53,
+    "tag": "Fill in the Blanks",
+    "question": "At 1.013 bar pressure, the normal boiling point of water is ______ Celsius.",
+    "options": [
+      "0 °C",
+      "37 °C",
+      "100 °C",
+      "273 °C"
+    ],
+    "answer": 2,
+    "hint": "At 1 atm (1.013 bar) pressure, water boils at 373.15 K.",
+    "explanation": "The normal boiling point of pure water at 1.013 bar (1 atm) pressure is 100 °C."
+  },
+  {
+    "id": 54,
+    "tag": "Fill in the Blanks",
+    "question": "______ is the branch of science that studies different kinds of matter and the transformation of one kind of matter into another.",
+    "options": [
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Geology"
+    ],
+    "answer": 1,
+    "hint": "The science of composition, structure, properties, and reactions of substances.",
+    "explanation": "Chemistry deals with the composition, structure, properties of matter, and the changes one form of matter undergoes into another."
+  },
+  {
+    "id": 55,
+    "tag": "Fill in the Blanks",
+    "question": "The word 'Chromatography' is derived from the Greek word ______.",
+    "options": [
+      "Chroma",
+      "Graphos",
+      "Atomos",
+      "Kinema"
+    ],
+    "answer": 0,
+    "hint": "This Greek word means 'colour'.",
+    "explanation": "The term 'chromatography' comes from the Greek word 'Chroma' meaning colour, as it was first used to separate coloured substances."
+  },
+  {
+    "id": 56,
+    "tag": "Fill in the Blanks",
+    "question": "The number of σ (sigma) bonds in CH₄ is ______.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "hint": "In methane, one carbon atom is bonded to four hydrogen atoms via single covalent bonds.",
+    "explanation": "A CH₄ molecule has four C–H single covalent bonds, hence 4 sigma (σ) bonds."
+  },
+  {
+    "id": 57,
+    "tag": "True / False",
+    "question": "Intermolecular hydrogen bonds are formed between two separate molecules of the same or different compounds.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "'Intermolecular' means occurring between two distinct molecules.",
+    "explanation": "When a hydrogen bond forms between two separate molecules of the same or different substances (such as HF or H₂O), it is called intermolecular hydrogen bonding. The statement is True."
+  },
+  {
+    "id": 58,
+    "tag": "True / False",
+    "question": "Energy is required to break a chemical bond.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Bond dissociation is an endothermic process.",
+    "explanation": "Breaking a chemical bond between two atoms always requires energy input (bond dissociation enthalpy). The statement is True."
+  },
+  {
+    "id": 59,
+    "tag": "True / False",
+    "question": "G.N. Lewis defined a base as an electron-pair donor.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Recall the Lewis acid-base concept (acid = electron-pair acceptor, base = electron-pair donor).",
+    "explanation": "According to the Lewis concept, a species that donates an electron pair is called a Lewis base. The statement is True."
+  },
+  {
+    "id": 60,
+    "tag": "True / False",
+    "question": "Kjeldahl's method is a method for the estimation of halogens.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "In Kjeldahl's method, organic compounds are heated with conc. H₂SO₄ to liberate ammonia.",
+    "explanation": "Kjeldahl's method is used for the quantitative estimation of nitrogen, not halogens. Hence, the statement is False."
+  },
+  {
+    "id": 61,
+    "tag": "True / False",
+    "question": "Partially activated palladised charcoal is called Lindlar's catalyst.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Check whether the catalyst is partially 'activated' or partially 'deactivated' (poisoned).",
+    "explanation": "Partially 'deactivated' palladised charcoal is known as Lindlar's catalyst, not partially activated. Thus, the statement is False."
+  },
+  {
+    "id": 62,
+    "tag": "True / False",
+    "question": "CaC₂ is the chemical formula of calcium dicarbide.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Look at the compound formed by Ca²⁺ and C₂²⁻ ions.",
+    "explanation": "CaC₂ is indeed the chemical formula of calcium carbide (calcium dicarbide), which reacts with water to produce ethyne. The statement is True."
+  },
+  {
+    "id": 63,
+    "tag": "One Word / Sentence",
+    "question": "Write the shape of an s-orbital.",
+    "options": [
+      "Spherical",
+      "Dumbbell",
+      "Double dumbbell",
+      "Linear"
+    ],
+    "answer": 0,
+    "hint": "An s-orbital is non-directional and symmetrical in all directions.",
+    "explanation": "The shape of an s-orbital is spherical."
+  },
+  {
+    "id": 64,
+    "tag": "One Word / Sentence",
+    "question": "What is one-half of the difference between the number of electrons present in bonding and antibonding molecular orbitals called?",
+    "options": [
+      "Bond Order",
+      "Bond Length",
+      "Bond Angle",
+      "Bond Enthalpy"
+    ],
+    "answer": 0,
+    "hint": "Identify the quantity given by 1/2 (N_b − N_a).",
+    "explanation": "Bond Order = 1/2 (N_b − N_a), where N_b and N_a are the number of electrons in bonding and antibonding molecular orbitals respectively."
+  },
+  {
+    "id": 65,
+    "tag": "One Word / Sentence",
+    "question": "Write the name of the mixture of reactants and products in equilibrium.",
+    "options": [
+      "Equilibrium mixture",
+      "Homogeneous solution",
+      "Colloidal mixture",
+      "Reaction intermediate"
+    ],
+    "answer": 0,
+    "hint": "The mixture obtained when a reversible reaction reaches chemical equilibrium.",
+    "explanation": "The mixture of reactants and products in the equilibrium state is called an equilibrium mixture."
+  },
+  {
+    "id": 66,
+    "tag": "One Word / Sentence",
+    "question": "Some solid substances change directly from solid to vapour state on heating without passing through the liquid state. Name this purification technique.",
+    "options": [
+      "Sublimation",
+      "Distillation",
+      "Crystallisation",
+      "Filtration"
+    ],
+    "answer": 0,
+    "hint": "Used to purify camphor, naphthalene, and iodine.",
+    "explanation": "This process and purification technique of direct conversion from solid to vapour is called sublimation."
+  },
+  {
+    "id": 67,
+    "tag": "One Word / Sentence",
+    "question": "Write the name of the first stable member of the alkyne series.",
+    "options": [
+      "Methyne",
+      "Ethyne (Acetylene, C₂H₂)",
+      "Propyne",
+      "Butyne"
+    ],
+    "answer": 1,
+    "hint": "At least two carbon atoms are needed to form a carbon-carbon triple bond.",
+    "explanation": "The first stable member of the alkyne homologous series (CₙH₂ₙ₋₂) is ethyne or acetylene (C₂H₂)."
+  },
+  {
+    "id": 68,
+    "tag": "MCQ",
+    "question": "The volume of 7 g of nitrogen gas at NTP will be —",
+    "options": [
+      "22.4 L",
+      "11.2 L",
+      "5.6 L",
+      "2.24 L"
+    ],
+    "answer": 2,
+    "hint": "Molar mass of N₂ is 28 g; find the number of moles in 7 g and multiply by 22.4 L.",
+    "explanation": "Moles of N₂ = 7 / 28 = 0.25 mol. Volume at NTP = 0.25 × 22.4 L = 5.6 L."
+  },
+  {
+    "id": 69,
+    "tag": "MCQ",
+    "question": "How many angular nodes will be present in a 4d orbital?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "hint": "The number of angular nodes equals the azimuthal quantum number (l).",
+    "explanation": "For a d-subshell, the azimuthal quantum number l = 2, so a 4d orbital has 2 angular nodes."
+  },
+  {
+    "id": 70,
+    "tag": "MCQ",
+    "question": "Which of the following has the maximum covalent character?",
+    "options": [
+      "NaCl",
+      "MgCl₂",
+      "AlCl₃",
+      "SiCl₄"
+    ],
+    "answer": 3,
+    "hint": "According to Fajan's rules, higher positive charge and smaller cation size increase covalent character.",
+    "explanation": "Among Na⁺, Mg²⁺, Al³⁺, and Si⁴⁺, Si⁴⁺ has the highest positive charge and smallest size, giving SiCl₄ maximum covalent character."
+  },
+  {
+    "id": 71,
+    "tag": "MCQ",
+    "question": "The relation between enthalpy (H), pressure (P), volume (V), and internal energy (U) is —",
+    "options": [
+      "U = H − PV",
+      "U = PV + H",
+      "H = U − PV",
+      "H = V + PU"
+    ],
+    "answer": 0,
+    "hint": "Rearrange the defining equation of enthalpy: H = U + PV.",
+    "explanation": "Since H = U + PV, rearranging gives U = H − PV."
+  },
+  {
+    "id": 72,
+    "tag": "MCQ",
+    "question": "Which of the following is the most stable carbocation?",
+    "options": [
+      "(CH₃)₂CH⁺",
+      "Ph₃C⁺",
+      "CH₃CH₂⁺",
+      "Ph₂CH⁺"
+    ],
+    "answer": 1,
+    "hint": "More phenyl (Ph) rings provide greater resonance stabilisation.",
+    "explanation": "Triphenylmethyl carbocation (Ph₃C⁺) is stabilised by extensive resonance across three benzene rings, making it the most stable."
+  },
+  {
+    "id": 73,
+    "tag": "MCQ",
+    "question": "Which of the following compounds is the most acidic?",
+    "options": [
+      "C₂H₄",
+      "C₂H₆",
+      "C₂H₂",
+      "C₃H₈"
+    ],
+    "answer": 2,
+    "hint": "An sp-hybridised carbon is more electronegative than sp² or sp³ carbon.",
+    "explanation": "In acetylene (C₂H₂), carbon is sp-hybridised (50% s-character), making the C–H bond polar and allowing easy release of H⁺."
+  },
+  {
+    "id": 74,
+    "tag": "Fill in the Blanks",
+    "question": "The number of significant figures in 0.00300 is ______.",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "hint": "Leading zeros before the first non-zero digit are not significant, whereas trailing zeros after a decimal point are significant.",
+    "explanation": "In 0.00300, the three leading zeros are non-significant, while 3 and the two trailing zeros are significant, giving 3 significant figures."
+  },
+  {
+    "id": 75,
+    "tag": "Fill in the Blanks",
+    "question": "Elements of Group 16 are generally called ______.",
+    "options": [
+      "Halogens",
+      "Chalcogens",
+      "Pnictogens",
+      "Noble gases"
+    ],
+    "answer": 1,
+    "hint": "These elements (O, S, Se, Te) are ore-forming elements.",
+    "explanation": "Group 16 elements (Oxygen family) are commonly known as chalcogens (ore-forming elements)."
+  },
+  {
+    "id": 76,
+    "tag": "Fill in the Blanks",
+    "question": "In a PCl₅ molecule, ______ hybridisation is found.",
+    "options": [
+      "sp³",
+      "sp³d",
+      "sp³d²",
+      "dsp²"
+    ],
+    "answer": 1,
+    "hint": "Phosphorus forms 5 sigma bonds with five chlorine atoms.",
+    "explanation": "The central phosphorus atom in PCl₅ has 5 bond pairs, resulting in sp³d hybridisation and trigonal bipyramidal geometry."
+  },
+  {
+    "id": 77,
+    "tag": "Fill in the Blanks",
+    "question": "The average oxidation number of carbon in C₃O₂ (carbon suboxide) is ______.",
+    "options": [
+      "+2",
+      "+4",
+      "+4/3",
+      "0"
+    ],
+    "answer": 2,
+    "hint": "Solve 3x + 2(−2) = 0 for x.",
+    "explanation": "In C₃O₂, 3x − 4 = 0 ⇒ x = +4/3 (in the structure O=C=C=C=O, the individual carbon oxidation states are +2, 0, and +2)."
+  },
+  {
+    "id": 78,
+    "tag": "Fill in the Blanks",
+    "question": "The functional isomer of alcohol is ______.",
+    "options": [
+      "Ether",
+      "Ketone",
+      "Aldehyde",
+      "Ester"
+    ],
+    "answer": 0,
+    "hint": "Both share the same general molecular formula CₙH₂ₙ₊₂O.",
+    "explanation": "Alcohols (–OH) and ethers (–O–) have the same molecular formula (CₙH₂ₙ₊₂O) but different functional groups, making them functional isomers."
+  },
+  {
+    "id": 79,
+    "tag": "Fill in the Blanks",
+    "question": "In the ozonolysis of an alkene (Alkene + O₃ → A —(H₂O/Zn)→ B), the main product B formed is ______.",
+    "options": [
+      "Alkane",
+      "Corresponding carbonyl compound (Aldehyde / Ketone)",
+      "Alkyne",
+      "Benzene"
+    ],
+    "answer": 1,
+    "hint": "Hydrolysis of the ozonide intermediate (A) cleaves the C=C bond to form C=O groups.",
+    "explanation": "Reductive ozonolysis of an alkene forms an ozonide (A), which upon hydrolysis yields corresponding carbonyl compounds (aldehydes or ketones)."
+  },
+  {
+    "id": 80,
+    "tag": "True / False",
+    "question": "p-block elements are called representative elements.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Both s-block and p-block elements together are termed representative or main-group elements.",
+    "explanation": "Elements of the s-block and p-block are collectively known as representative or main-group elements. The statement is True."
+  },
+  {
+    "id": 81,
+    "tag": "True / False",
+    "question": "The heat of neutralisation of a strong acid and a strong base is −37 kJ.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Recall the constant enthalpy released when 1 gram equivalent of a strong acid neutralises a strong base.",
+    "explanation": "The enthalpy of neutralisation of a strong acid and a strong base is always −57.1 kJ mol⁻¹ (or −13.7 kcal), not −37 kJ. The statement is False."
+  },
+  {
+    "id": 82,
+    "tag": "True / False",
+    "question": "The concept of pH scale was given by Henderson.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Distinguish between the contributions of Sorensen and Henderson.",
+    "explanation": "The pH scale was introduced by Sorensen, whereas Henderson formulated the equation for buffer pH. Hence, the statement is False."
+  },
+  {
+    "id": 83,
+    "tag": "True / False",
+    "question": "In a Daniell cell, a hydrogen bridge is used to maintain continuous flow of ions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "What is the U-shaped tube filled with KCl or KNO₃ connecting the two half-cells called?",
+    "explanation": "A salt bridge (not a hydrogen bridge) is used in a Daniell cell to maintain electrical neutrality and ion flow. The statement is False."
+  },
+  {
+    "id": 84,
+    "tag": "True / False",
+    "question": "The carbon atom in CH₃Cl undergoes sp³ hybridisation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Carbon is bonded to four atoms via four single sigma bonds.",
+    "explanation": "In CH₃Cl, the carbon atom forms 4 sigma bonds and therefore has sp³ hybridisation. The statement is True."
+  },
+  {
+    "id": 85,
+    "tag": "True / False",
+    "question": "Compounds containing more than two fused benzene rings are carcinogenic.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Recall the biological effect of polynuclear aromatic hydrocarbons (PAHs).",
+    "explanation": "Polynuclear hydrocarbons containing more than two fused benzene rings (such as 1,2-benzanthracene) are toxic and carcinogenic. The statement is True."
+  },
+  {
+    "id": 86,
+    "tag": "One Word / Sentence",
+    "question": "Write the mathematical expression of Heisenberg's Uncertainty Principle.",
+    "options": [
+      "Δx · Δp ≥ h / (4π)",
+      "Δx · Δp = 0",
+      "λ = h / (mv)",
+      "E = mc²"
+    ],
+    "answer": 0,
+    "hint": "Relate uncertainty in position (Δx) and uncertainty in momentum (Δp).",
+    "explanation": "According to Heisenberg's Uncertainty Principle, Δx · Δp ≥ h / (4π) or Δx · mΔv ≥ h / (4π)."
+  },
+  {
+    "id": 87,
+    "tag": "One Word / Sentence",
+    "question": "Write the IUPAC name and symbol of the element with atomic number 120.",
+    "options": [
+      "Unbinilium, Symbol: Ubn",
+      "Ununnilium, Symbol: Uun",
+      "Unbiunium, Symbol: Ubu",
+      "Binilium, Symbol: Bn"
+    ],
+    "answer": 0,
+    "hint": "Use IUPAC numerical roots: 1 = un, 2 = bi, 0 = nil, followed by '-ium'.",
+    "explanation": "Combining 1 (un) + 2 (bi) + 0 (nil) + ium gives the IUPAC name Unbinilium and symbol Ubn."
+  },
+  {
+    "id": 88,
+    "tag": "One Word / Sentence",
+    "question": "What is the condition for a process to occur under adiabatic conditions?",
+    "options": [
+      "q = 0",
+      "ΔT = 0",
+      "ΔP = 0",
+      "ΔV = 0"
+    ],
+    "answer": 0,
+    "hint": "In an adiabatic process, no heat enters or leaves the system.",
+    "explanation": "For an adiabatic process, there is no exchange of heat between the system and surroundings, i.e., q = 0."
+  },
+  {
+    "id": 89,
+    "tag": "One Word / Sentence",
+    "question": "If the pH value of an aqueous solution is zero, what will be the nature of the solution?",
+    "options": [
+      "Strongly (highly) acidic",
+      "Neutral",
+      "Weakly basic",
+      "Strongly basic"
+    ],
+    "answer": 0,
+    "hint": "pH = 0 implies [H⁺] = 10⁰ = 1 M.",
+    "explanation": "A pH of zero indicates a very high concentration of H⁺ ions (1 M), so the solution is strongly acidic."
+  },
+  {
+    "id": 90,
+    "tag": "One Word / Sentence",
+    "question": "What is formed when sodium benzoate is heated with soda lime?",
+    "options": [
+      "Benzene (C₆H₆)",
+      "Phenol",
+      "Toluene",
+      "Aniline"
+    ],
+    "answer": 0,
+    "hint": "This is a standard laboratory method for preparing benzene.",
+    "explanation": "Heating sodium benzoate with soda lime (NaOH + CaO) yields benzene (C₆H₆) via decarboxylation."
+  },
+  {
+    "id": 91,
+    "tag": "MCQ",
+    "question": "An element has atomic number 11; the nature of its oxide will be —",
+    "options": [
+      "Acidic",
+      "Basic",
+      "Amphoteric",
+      "Neutral"
+    ],
+    "answer": 1,
+    "hint": "Atomic number 11 is Sodium (Na), a strongly electropositive alkali metal.",
+    "explanation": "Sodium (Na) is an alkali metal whose oxide (Na₂O) dissolves in water to form NaOH, so its nature is basic."
+  },
+  {
+    "id": 92,
+    "tag": "MCQ",
+    "question": "The relation between enthalpy (H), pressure (P), volume (V), and internal energy (U) is —",
+    "options": [
+      "U = H + PV",
+      "H = U + PV",
+      "H = U − PV",
+      "H = E + P + V"
+    ],
+    "answer": 1,
+    "hint": "Recall the standard definition of enthalpy.",
+    "explanation": "In thermodynamics, enthalpy is defined as the sum of internal energy and pressure-volume work: H = U + PV."
+  },
+  {
+    "id": 93,
+    "tag": "MCQ",
+    "question": "Which expression is correct for the equilibrium 2HI(g) ⇌ H₂(g) + I₂(g)?",
+    "options": [
+      "K_p = K_c",
+      "K_p > K_c",
+      "K_c = 2K_p",
+      "K_p = K_c(RT)²"
+    ],
+    "answer": 0,
+    "hint": "Calculate Δn_g = (1 + 1) − 2 = 0.",
+    "explanation": "Since K_p = K_c(RT)^Δn_g and Δn_g = 2 − 2 = 0 here, we get K_p = K_c(RT)⁰ = K_c."
+  },
+  {
+    "id": 94,
+    "tag": "MCQ",
+    "question": "Used as a moderator in a nuclear reactor —",
+    "options": [
+      "Cd",
+      "U-235",
+      "Pb",
+      "D₂O"
+    ],
+    "answer": 3,
+    "hint": "Heavy water is used to slow down fast-moving neutrons.",
+    "explanation": "Heavy water (D₂O) or graphite is used as a moderator in nuclear reactors to slow down fast neutrons."
+  },
+  {
+    "id": 95,
+    "tag": "MCQ",
+    "question": "Carbogen is —",
+    "options": [
+      "Pure carbon",
+      "COCl₂",
+      "CO + CO₂",
+      "CO₂ + O₂"
+    ],
+    "answer": 3,
+    "hint": "Used in hospitals for artificial respiration.",
+    "explanation": "A mixture of oxygen (95%) and carbon dioxide (5%), i.e., CO₂ + O₂, is known as carbogen."
+  },
+  {
+    "id": 96,
+    "tag": "MCQ",
+    "question": "A free radical is —",
+    "options": [
+      "Neutral in character",
+      "Short-lived",
+      "Paramagnetic",
+      "All of the above"
+    ],
+    "answer": 3,
+    "hint": "A free radical carries an unpaired electron and has no net electric charge.",
+    "explanation": "Free radicals are electrically neutral, highly reactive (short-lived), and paramagnetic due to the presence of an unpaired electron."
+  },
+  {
+    "id": 97,
+    "tag": "Fill in the Blanks",
+    "question": "______ have the same number of protons.",
+    "options": [
+      "Isotopes",
+      "Isobars",
+      "Isotones",
+      "Isoelectronic species"
+    ],
+    "answer": 0,
+    "hint": "Atoms of the same element having the same atomic number.",
+    "explanation": "Isotopes have the same atomic number (number of protons) but different mass numbers."
+  },
+  {
+    "id": 98,
+    "tag": "Fill in the Blanks",
+    "question": "The electron affinity of fluorine is ______ than that of chlorine.",
+    "options": [
+      "More",
+      "Less",
+      "Equal",
+      "Zero"
+    ],
+    "answer": 1,
+    "hint": "Strong inter-electronic repulsion occurs in the compact 2p orbital of fluorine.",
+    "explanation": "Due to the very small size of the fluorine atom, strong electron-electron repulsion occurs in its 2p subshell, making its electron affinity less than that of chlorine."
+  },
+  {
+    "id": 99,
+    "tag": "Fill in the Blanks",
+    "question": "With an increase in bond angle, the value of dipole moment ______.",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Remains unchanged",
+      "Doubles"
+    ],
+    "answer": 1,
+    "hint": "In μ = √(μ₁² + μ₂² + 2μ₁μ₂ cos θ), as θ increases from 0° to 180°, cos θ decreases.",
+    "explanation": "As the bond angle (θ) between two polar bonds increases, cos θ decreases, causing the resultant dipole moment to decrease."
+  },
+  {
+    "id": 100,
+    "tag": "Fill in the Blanks",
+    "question": "______ ions will cause hardness in a sample of water.",
+    "options": [
+      "Ca²⁺",
+      "Na⁺",
+      "K⁺",
+      "NH₄⁺"
+    ],
+    "answer": 0,
+    "hint": "Soluble salts of calcium and magnesium make water hard.",
+    "explanation": "The presence of dissolved calcium (Ca²⁺) and magnesium (Mg²⁺) ions causes hardness in water."
+  },
+  {
+    "id": 101,
+    "tag": "Fill in the Blanks",
+    "question": "In Grignard reagent, ______ metal forms an organometallic bond.",
+    "options": [
+      "Mg",
+      "Na",
+      "K",
+      "Fe"
+    ],
+    "answer": 0,
+    "hint": "The general formula of Grignard reagent is R–Mg–X.",
+    "explanation": "In a Grignard reagent (alkyl magnesium halide, R–Mg–X), Magnesium (Mg) forms a covalent organometallic bond with carbon."
+  },
+  {
+    "id": 102,
+    "tag": "Fill in the Blanks",
+    "question": "The shape of carbonium ion (CH₃⁺) is ______.",
+    "options": [
+      "Linear",
+      "Pyramidal",
+      "Planar (Trigonal planar)",
+      "Octahedral"
+    ],
+    "answer": 2,
+    "hint": "Carbon in CH₃⁺ is sp² hybridised with three bond pairs and no lone pair.",
+    "explanation": "CH₃⁺ has sp² hybridisation with three sigma bonds and no lone pair, giving it a trigonal planar shape (whereas CH₃⁻ is pyramidal)."
+  },
+  {
+    "id": 103,
+    "tag": "One Word / Sentence",
+    "question": "What will be the mass of 22.4 L of CO₂ at STP?",
+    "options": [
+      "22 g",
+      "44 g",
+      "12 g",
+      "32 g"
+    ],
+    "answer": 1,
+    "hint": "22.4 L of any gas at STP equals 1 mole, whose mass is its gram molecular mass.",
+    "explanation": "22.4 L of CO₂ at STP = 1 mole of CO₂, which has a mass of 12 + (2 × 16) = 44 g."
+  },
+  {
+    "id": 104,
+    "tag": "One Word / Sentence",
+    "question": "What is the full form of 'LCAO'?",
+    "options": [
+      "Linear Combination of Atomic Orbitals",
+      "Light Control and Optical Analysis",
+      "Linear Chemical Atomic Order",
+      "Lowest Combined Atomic Orbital"
+    ],
+    "answer": 0,
+    "hint": "A method used in Molecular Orbital Theory to form molecular orbitals.",
+    "explanation": "LCAO stands for Linear Combination of Atomic Orbitals."
+  },
+  {
+    "id": 105,
+    "tag": "One Word / Sentence",
+    "question": "What is the oxidation state of Cl in CaOCl₂ (bleaching powder)?",
+    "options": [
+      "+1 and −1 respectively for the two Cl atoms (average 0)",
+      "+1 for both",
+      "−1 for both",
+      "+2"
+    ],
+    "answer": 0,
+    "hint": "Bleaching powder has the mixed-salt formula Ca(OCl)Cl containing OCl⁻ and Cl⁻ ions.",
+    "explanation": "In Ca(OCl)Cl, the Cl in hypochlorite (OCl⁻) has an oxidation state of +1, while the chloride ion (Cl⁻) has −1 (average 0)."
+  },
+  {
+    "id": 106,
+    "tag": "One Word / Sentence",
+    "question": "Write the correct decreasing order of hydration energy of alkali metal ions.",
+    "options": [
+      "Na⁺ > Rb⁺ > K⁺ > Li⁺",
+      "Li⁺ > Na⁺ > K⁺ > Rb⁺",
+      "Rb⁺ > K⁺ > Na⁺ > Li⁺",
+      "K⁺ > Li⁺ > Na⁺ > Rb⁺"
+    ],
+    "answer": 1,
+    "hint": "Smaller ions have higher charge density and hence greater hydration enthalpy.",
+    "explanation": "Hydration enthalpy decreases as ionic size increases down the group: Li⁺ > Na⁺ > K⁺ > Rb⁺."
+  },
+  {
+    "id": 107,
+    "tag": "One Word / Sentence",
+    "question": "Write the IUPAC name of the compound having two CH₃ groups at 1,2-positions on a benzene ring (o-xylene).",
+    "options": [
+      "1,2-Dimethylbenzene",
+      "Ethylbenzene",
+      "Toluene",
+      "1,3,5-Trimethylbenzene"
+    ],
+    "answer": 0,
+    "hint": "Indicate the substituent positions (1 and 2) on the benzene ring.",
+    "explanation": "A benzene ring with two methyl groups at positions 1 and 2 is named 1,2-Dimethylbenzene (and 1,3- or 1,4-dimethylbenzene for meta/para isomers)."
+  },
+  {
+    "id": 108,
+    "tag": "One Word / Sentence",
+    "question": "What is formed when iodoform is heated with silver powder?",
+    "options": [
+      "Methane",
+      "Ethene",
+      "Acetylene (Ethyne, C₂H₂)",
+      "Benzene"
+    ],
+    "answer": 2,
+    "hint": "Complete the reaction: 2 CHI₃ + 6 Ag → ? + 6 AgI.",
+    "explanation": "Heating iodoform with silver powder causes dehalogenation to produce acetylene (ethyne, C₂H₂) gas."
+  },
+  {
+    "id": 109,
+    "tag": "MCQ",
+    "question": "Which of the following is NOT an SI unit?",
+    "options": [
+      "Metre",
+      "Mole",
+      "Candela",
+      "Litre"
+    ],
+    "answer": 3,
+    "hint": "The SI unit of volume is cubic metre (m³).",
+    "explanation": "Metre, mole, and candela are base SI units, whereas litre (L) is not an SI unit."
+  },
+  {
+    "id": 110,
+    "tag": "MCQ",
+    "question": "The number of neutrons in ₆C¹³ is —",
+    "options": [
+      "6",
+      "7",
+      "13",
+      "19"
+    ],
+    "answer": 1,
+    "hint": "Number of neutrons = Mass number (A) − Atomic number (Z).",
+    "explanation": "In ₆C¹³, mass number = 13 and atomic number = 6, so the number of neutrons = 13 − 6 = 7."
+  },
+  {
+    "id": 111,
+    "tag": "MCQ",
+    "question": "Which of the following elements has the highest ionisation potential?",
+    "options": [
+      "Mg",
+      "Na",
+      "C",
+      "F"
+    ],
+    "answer": 3,
+    "hint": "The halogen with the smallest atomic size and highest effective nuclear charge has the highest ionisation energy.",
+    "explanation": "Among the given elements, Fluorine (F) has the smallest atomic radius and strongest nuclear pull, giving it the highest ionisation potential."
+  },
+  {
+    "id": 112,
+    "tag": "MCQ",
+    "question": "According to Arrhenius theory, acids are substances that dissociate in water to give —",
+    "options": [
+      "Hydrogen ions",
+      "Hydroxyl ions",
+      "Electron donors",
+      "Electron acceptors"
+    ],
+    "answer": 0,
+    "hint": "Substances that release H⁺ (or H₃O⁺) ions in aqueous solution.",
+    "explanation": "According to the Arrhenius concept, acids are substances that dissociate in water to produce hydrogen ions (H⁺)."
+  },
+  {
+    "id": 113,
+    "tag": "MCQ",
+    "question": "The IUPAC word root for an organic compound with formula C₃H₈ will be —",
+    "options": [
+      "Tri",
+      "Eth",
+      "But",
+      "Prop"
+    ],
+    "answer": 3,
+    "hint": "Recall the word root used for a 3-carbon chain.",
+    "explanation": "1 carbon = Meth, 2 carbons = Eth, 3 carbons = Prop, 4 carbons = But. Thus, the word root for C₃H₈ is 'Prop'."
+  },
+  {
+    "id": 114,
+    "tag": "MCQ",
+    "question": "The value of H–C–H bond angle in methane (CH₄) is —",
+    "options": [
+      "100°.5'",
+      "109°",
+      "109°.5' (109.5°)",
+      "180°"
+    ],
+    "answer": 2,
+    "hint": "Recall the standard bond angle of a regular tetrahedral geometry.",
+    "explanation": "In a tetrahedral methane (CH₄) molecule, each H–C–H bond angle is 109.5° (109°28')."
+  },
+  {
+    "id": 115,
+    "tag": "Fill in the Blanks",
+    "question": "The mass of an electron (mₑ) is ______ kg.",
+    "options": [
+      "9.109 × 10⁻³¹",
+      "1.672 × 10⁻²⁷",
+      "1.675 × 10⁻²⁷",
+      "6.626 × 10⁻³⁴"
+    ],
+    "answer": 0,
+    "hint": "The electron is the lightest fundamental subatomic particle.",
+    "explanation": "The rest mass of an electron is mₑ = 9.109 × 10⁻³¹ kg."
+  },
+  {
+    "id": 116,
+    "tag": "Fill in the Blanks",
+    "question": "The fundamental basis of the modern periodic table, formed by modifying Mendeleev's periodic table, is ______.",
+    "options": [
+      "Atomic mass",
+      "Atomic number",
+      "Number of neutrons",
+      "Atomic radius"
+    ],
+    "answer": 1,
+    "hint": "After Henry Moseley's X-ray experiments, properties of elements were found to be periodic functions of Z.",
+    "explanation": "According to the Modern Periodic Law, the physical and chemical properties of elements are periodic functions of their atomic numbers."
+  },
+  {
+    "id": 117,
+    "tag": "Fill in the Blanks",
+    "question": "There is/are ______ double bond(s) in a C₂H₄ molecule.",
+    "options": [
+      "1 (one)",
+      "2 (two)",
+      "3 (three)",
+      "0 (zero)"
+    ],
+    "answer": 0,
+    "hint": "Look at the structure of ethene (H₂C=CH₂).",
+    "explanation": "Ethene (C₂H₄) has the structure CH₂=CH₂, containing 1 double bond between the two carbon atoms."
+  },
+  {
+    "id": 118,
+    "tag": "Fill in the Blanks",
+    "question": "The expression for change in internal energy occurring via both work done and heat transfer is ______.",
+    "options": [
+      "ΔU = q + w",
+      "ΔU = q − w",
+      "ΔH = U + PV",
+      "q = m · s · ΔT"
+    ],
+    "answer": 0,
+    "hint": "Write the equation of the First Law of Thermodynamics.",
+    "explanation": "The change in internal energy of a system is given by ΔU = q + w."
+  },
+  {
+    "id": 119,
+    "tag": "Fill in the Blanks",
+    "question": "There are ______ sigma bonds present in HC≡C–CH=CH–CH₃.",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 2,
+    "hint": "Every single bond has 1 σ, a double bond has 1 σ, and a triple bond also has 1 σ bond (count all C–H and C–C bonds).",
+    "explanation": "The molecule contains 6 C–H sigma bonds and 4 C–C sigma bonds, giving a total of 6 + 4 = 10 sigma bonds."
+  },
+  {
+    "id": 120,
+    "tag": "Fill in the Blanks",
+    "question": "Hydrocarbons in which two halogen atoms are present on two adjacent carbon atoms are called ______.",
+    "options": [
+      "Gem-dihalides",
+      "Vicinal dihalides",
+      "Monohalides",
+      "Trihalides"
+    ],
+    "answer": 1,
+    "hint": "The term 'vicinal' refers to adjacent positions.",
+    "explanation": "Dihaloalkanes having two halogen atoms attached to two adjacent carbon atoms are called vicinal dihalides."
+  },
+  {
+    "id": 121,
+    "tag": "True / False",
+    "question": "The correct formula to convert °C to °F is °F = (5/9)(°C) + 32.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Substitute 100 °C; the result should be 212 °F. Check the fraction in the formula.",
+    "explanation": "The correct conversion formula is °F = (9/5)(°C) + 32, not 5/9. Hence, the statement is False."
+  },
+  {
+    "id": 122,
+    "tag": "True / False",
+    "question": "In 1932, Chadwick discovered the neutron by bombarding a thin sheet of beryllium with alpha particles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Recall the discoverer and year of discovery of the neutron.",
+    "explanation": "In 1932, James Chadwick discovered neutral particles called neutrons by bombarding a thin beryllium sheet with α-particles. The statement is True."
+  },
+  {
+    "id": 123,
+    "tag": "True / False",
+    "question": "NH₃ has sp³ hybridisation and its shape is trigonal pyramidal.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Nitrogen in NH₃ has 3 bond pairs and 1 lone pair of electrons.",
+    "explanation": "With 3 bond pairs + 1 lone pair = 4 hybrid orbitals, NH₃ undergoes sp³ hybridisation and adopts a trigonal pyramidal geometry. The statement is True."
+  },
+  {
+    "id": 124,
+    "tag": "True / False",
+    "question": "The value of enthalpy of combustion ΔH is always positive.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Combustion is an exothermic process that releases heat.",
+    "explanation": "All combustion reactions are exothermic, so the enthalpy of combustion (ΔH) is always negative. The statement is False."
+  },
+  {
+    "id": 125,
+    "tag": "True / False",
+    "question": "In CH₂=CH–CH₂–CH₃, the first carbon has sp³ hybridisation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "The first carbon (CH₂=) is attached to a double bond and forms 3 sigma bonds.",
+    "explanation": "Since the first carbon atom forms 3 sigma bonds and 1 pi bond, its hybridisation is sp², not sp³. The statement is False."
+  },
+  {
+    "id": 126,
+    "tag": "True / False",
+    "question": "Geometrical isomerism is found in alkenes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Rotation around the carbon-carbon double bond (C=C) is restricted.",
+    "explanation": "Due to restricted rotation about the C=C double bond, suitably substituted alkenes exhibit cis-trans geometrical isomerism. The statement is True."
+  },
+  {
+    "id": 127,
+    "tag": "One Word / Sentence",
+    "question": "Calculate the molar mass of CO₂.",
+    "options": [
+      "28 g mol⁻¹",
+      "32 g mol⁻¹",
+      "44 g mol⁻¹",
+      "48 g mol⁻¹"
+    ],
+    "answer": 2,
+    "hint": "Add the atomic masses of one carbon (12) and two oxygen atoms (2 × 16).",
+    "explanation": "Molar mass of CO₂ = 12 + (2 × 16) = 12 + 32 = 44 g mol⁻¹."
+  },
+  {
+    "id": 128,
+    "tag": "One Word / Sentence",
+    "question": "Write the de Broglie equation.",
+    "options": [
+      "λ = h / (mv)",
+      "E = hν",
+      "Δx · Δp ≥ h / (4π)",
+      "PV = nRT"
+    ],
+    "answer": 0,
+    "hint": "Relate the wavelength (λ) of a matter wave to the momentum (p = mv) of the particle.",
+    "explanation": "According to the de Broglie equation, the wavelength associated with a moving particle is λ = h / (mv) or λ = h / p."
+  },
+  {
+    "id": 129,
+    "tag": "One Word / Sentence",
+    "question": "Arrange HF, HCl, HBr, and HI in increasing order of acid strength.",
+    "options": [
+      "HI < HBr < HCl < HF",
+      "HF < HCl < HBr < HI",
+      "HCl < HF < HBr < HI",
+      "HBr < HI < HF < HCl"
+    ],
+    "answer": 1,
+    "hint": "Down the group, H–X bond length increases and bond dissociation enthalpy decreases.",
+    "explanation": "Because the H–I bond is the weakest, HI donates H⁺ most readily. Hence, the increasing order of acid strength is HF < HCl < HBr < HI."
+  },
+  {
+    "id": 130,
+    "tag": "One Word / Sentence",
+    "question": "State the shape of methyl carbanion (CH₃⁻).",
+    "options": [
+      "Planar",
+      "Trigonal pyramidal",
+      "Linear",
+      "Octahedral"
+    ],
+    "answer": 1,
+    "hint": "Carbon in CH₃⁻ has 3 bond pairs and 1 lone pair (sp³ hybridisation).",
+    "explanation": "Due to sp³ hybridisation and one lone pair of electrons, methyl carbanion (CH₃⁻) has a trigonal pyramidal shape."
+  },
+  {
+    "id": 131,
+    "tag": "One Word / Sentence",
+    "question": "Write the chemical equation for the reaction of calcium carbide with water.",
+    "options": [
+      "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂",
+      "CaC₂ + H₂O → CH₄ + CaO",
+      "CaC₂ + 2H₂O → C₂H₄ + Ca(OH)₂",
+      "CaC₂ + O₂ → CaO + 2CO"
+    ],
+    "answer": 0,
+    "hint": "Reaction of calcium carbide with water produces acetylene gas and slaked lime.",
+    "explanation": "The balanced chemical equation is: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂."
+  },
+  {
+    "id": 132,
+    "tag": "MCQ",
+    "question": "The number of electrons in Cl⁻ ion will be —",
+    "options": [
+      "19",
+      "18",
+      "17",
+      "20"
+    ],
+    "answer": 1,
+    "hint": "Atomic number of chlorine is 17, and a single negative charge means 1 extra electron.",
+    "explanation": "A neutral Cl atom has 17 electrons, so after gaining 1 electron, the Cl⁻ ion has 17 + 1 = 18 electrons."
+  },
+  {
+    "id": 133,
+    "tag": "MCQ",
+    "question": "Variable valency is exhibited by —",
+    "options": [
+      "Alkali metals",
+      "Noble gases",
+      "Transition elements",
+      "Alkaline earth metals"
+    ],
+    "answer": 2,
+    "hint": "Comparable energies of ns and (n−1)d orbitals allow multiple oxidation states.",
+    "explanation": "Transition elements (d-block elements) exhibit variable valency because both ns and (n−1)d electrons can participate in bonding."
+  },
+  {
+    "id": 134,
+    "tag": "MCQ",
+    "question": "The hybridisation found in each carbon of C₂H₂ is —",
+    "options": [
+      "sp",
+      "sp²",
+      "sp³d",
+      "sp³"
+    ],
+    "answer": 0,
+    "hint": "In acetylene (HC≡CH), each carbon forms two sigma and two pi bonds.",
+    "explanation": "Each carbon atom in C₂H₂ forms 2 sigma bonds and therefore undergoes sp hybridisation."
+  },
+  {
+    "id": 135,
+    "tag": "MCQ",
+    "question": "Conformational isomerism is found in —",
+    "options": [
+      "Benzene",
+      "Ethane",
+      "Ethylene",
+      "Acetylene"
+    ],
+    "answer": 1,
+    "hint": "Free rotation around a carbon-carbon single bond (C–C) gives rise to conformations.",
+    "explanation": "Ethane (CH₃–CH₃) exhibits staggered and eclipsed conformations due to free rotation around the C–C single bond."
+  },
+  {
+    "id": 136,
+    "tag": "Fill in the Blanks",
+    "question": "The electron affinity of noble gases is ______.",
+    "options": [
+      "Zero",
+      "Maximum",
+      "Negative",
+      "Infinite"
+    ],
+    "answer": 0,
+    "hint": "They possess a stable, completely filled valence shell configuration.",
+    "explanation": "Due to stable, completely filled electronic configurations, noble gases have nearly zero electron affinity (large positive electron gain enthalpy)."
+  },
+  {
+    "id": 137,
+    "tag": "Fill in the Blanks",
+    "question": "Kjeldahl's method is used in the estimation of ______ element.",
+    "options": [
+      "Nitrogen (N)",
+      "Sulphur (S)",
+      "Halogen (X)",
+      "Phosphorus (P)"
+    ],
+    "answer": 0,
+    "hint": "Widely used to estimate nitrogen content in proteins, fertilisers, and organic compounds.",
+    "explanation": "Kjeldahl's method is used for the quantitative estimation of nitrogen (N) in organic compounds."
+  },
+  {
+    "id": 138,
+    "tag": "Fill in the Blanks",
+    "question": "The empirical formula of benzene is ______.",
+    "options": [
+      "CH",
+      "CH₂",
+      "C₂H₂",
+      "C₆H₆"
+    ],
+    "answer": 0,
+    "hint": "Find the simplest whole-number ratio of C and H atoms in C₆H₆ (6 : 6 = 1 : 1).",
+    "explanation": "In benzene (C₆H₆), the simplest atomic ratio of C to H is 1 : 1, so its empirical formula is CH."
+  },
+  {
+    "id": 139,
+    "tag": "Fill in the Blanks",
+    "question": "The general formula of alkane is ______.",
+    "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₊₁"
+    ],
+    "answer": 0,
+    "hint": "Write the general formula for saturated open-chain hydrocarbons.",
+    "explanation": "Saturated hydrocarbons belonging to the alkane series have the general formula CₙH₂ₙ₊₂."
+  },
+  {
+    "id": 140,
+    "tag": "Fill in the Blanks",
+    "question": "The main component of marsh gas is ______.",
+    "options": [
+      "Methane (CH₄)",
+      "Ethane (C₂H₆)",
+      "Propane (C₃H₈)",
+      "Butane (C₄H₁₀)"
+    ],
+    "answer": 0,
+    "hint": "Gas produced by anaerobic decomposition of organic matter in marshy areas.",
+    "explanation": "The major constituent of marsh gas produced in marshy lands is methane (CH₄)."
+  },
+  {
+    "id": 141,
+    "tag": "True / False",
+    "question": "The amount of solute in grams present in 100 g of solution is called molarity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Molarity is defined as the number of moles of solute per litre of solution.",
+    "explanation": "Number of moles of solute dissolved in 1 litre of solution is called molarity, whereas grams of solute in 100 g solution is mass percentage. The statement is False."
+  },
+  {
+    "id": 142,
+    "tag": "True / False",
+    "question": "Electrons and protons are found inside the nucleus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Recall which subatomic particles constitute the nucleons.",
+    "explanation": "Protons and neutrons reside inside the atomic nucleus, while electrons revolve around the nucleus in shells. The statement is False."
+  },
+  {
+    "id": 143,
+    "tag": "True / False",
+    "question": "de Broglie's principle applies to a moving particle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "In λ = h / (mv), wavelength is defined for particles in motion (v ≠ 0).",
+    "explanation": "According to de Broglie, every microscopic particle in motion exhibits dual wave-particle nature. The statement is True."
+  },
+  {
+    "id": 144,
+    "tag": "True / False",
+    "question": "The shape of an NH₃ molecule is pyramidal.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Ammonia has one lone pair on the nitrogen atom.",
+    "explanation": "Due to sp³ hybridisation and the presence of one lone pair, the NH₃ molecule has a trigonal pyramidal shape. The statement is True."
+  },
+  {
+    "id": 145,
+    "tag": "True / False",
+    "question": "For a gas, the values of C_p and C_v are equal.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Recall Mayer's relation: C_p − C_v = R.",
+    "explanation": "For an ideal gas, C_p − C_v = R, meaning C_p is always greater than C_v, not equal. The statement is False."
+  },
+  {
+    "id": 146,
+    "tag": "True / False",
+    "question": "Conversion of a solid substance directly into vapour without passing through the liquid state is called sublimation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Check the definition of phase transition from solid directly to gas.",
+    "explanation": "The direct change of a solid into vapour on heating without passing through the intermediate liquid state is called sublimation. The statement is True."
+  },
+  {
+    "id": 147,
+    "tag": "One Word / Sentence",
+    "question": "Who is known as the Father of Chemistry?",
+    "options": [
+      "Antoine Lavoisier",
+      "John Dalton",
+      "Dmitri Mendeleev",
+      "Robert Boyle"
+    ],
+    "answer": 0,
+    "hint": "French chemist who established the Law of Conservation of Mass.",
+    "explanation": "Antoine Lavoisier is regarded as the Father of Modern Chemistry."
+  },
+  {
+    "id": 148,
+    "tag": "One Word / Sentence",
+    "question": "Which orbital has no directional effect?",
+    "options": [
+      "s-orbital",
+      "p-orbital",
+      "d-orbital",
+      "f-orbital"
+    ],
+    "answer": 0,
+    "hint": "A spherically symmetrical orbital has equal electron density in all directions.",
+    "explanation": "Due to its spherical symmetry, the s-orbital is non-directional and has no directional effect."
+  },
+  {
+    "id": 149,
+    "tag": "One Word / Sentence",
+    "question": "Name the strongest reducing agent in the periodic table (in aqueous solution).",
+    "options": [
+      "Lithium (Li)",
+      "Caesium (Cs)",
+      "Fluorine (F)",
+      "Sodium (Na)"
+    ],
+    "answer": 0,
+    "hint": "Because of its exceptionally high hydration enthalpy, it has the most negative standard reduction potential (−3.04 V).",
+    "explanation": "Due to its very high hydration enthalpy, Lithium (Li) is the strongest reducing agent in aqueous solution."
+  },
+  {
+    "id": 150,
+    "tag": "One Word / Sentence",
+    "question": "Name the bond formed by s–p overlapping.",
+    "options": [
+      "Sigma (σ) bond",
+      "Pi (π) bond",
+      "Ionic bond",
+      "Hydrogen bond"
+    ],
+    "answer": 0,
+    "hint": "Head-on (axial) overlapping of orbitals forms a strong covalent bond.",
+    "explanation": "Axial (head-on) overlapping between s and p orbitals always forms a sigma (σ) bond."
+  },
+  {
+    "id": 151,
+    "tag": "One Word / Sentence",
+    "question": "What type of hybridisation is found in the carbon atoms of a benzene ring?",
+    "options": [
+      "sp",
+      "sp²",
+      "sp³",
+      "sp³d"
+    ],
+    "answer": 1,
+    "hint": "Each carbon in benzene forms 3 sigma bonds and 1 pi bond.",
+    "explanation": "Each carbon atom in a benzene ring is sp² hybridised, giving benzene a planar hexagonal structure."
+  },
+  {
+    "id": 152,
+    "tag": "MCQ",
+    "question": "The number of electrons in sodium ion (Na⁺) is —",
+    "options": [
+      "10",
+      "9",
+      "11",
+      "12"
+    ],
+    "answer": 0,
+    "hint": "Atomic number of sodium is 11; 1 electron is lost to form Na⁺.",
+    "explanation": "A neutral Na atom has 11 electrons, so after losing 1 electron, the Na⁺ ion contains 11 − 1 = 10 electrons."
+  },
+  {
+    "id": 153,
+    "tag": "MCQ",
+    "question": "How many groups are there in the modern periodic table?",
+    "options": [
+      "18",
+      "15",
+      "14",
+      "16"
+    ],
+    "answer": 0,
+    "hint": "Count the total number of vertical columns in the modern periodic table.",
+    "explanation": "The modern periodic table consists of 7 horizontal periods and 18 vertical groups."
+  },
+  {
+    "id": 154,
+    "tag": "MCQ",
+    "question": "Which of the following compounds is electrovalent (ionic)?",
+    "options": [
+      "CCl₄",
+      "NaCl",
+      "CHCl₃",
+      "O₂"
+    ],
+    "answer": 1,
+    "hint": "A compound formed by complete electron transfer between a metal and a non-metal.",
+    "explanation": "Sodium chloride (NaCl) is formed by electrostatic attraction between Na⁺ and Cl⁻ ions, making it an electrovalent compound."
+  },
+  {
+    "id": 155,
+    "tag": "Fill in the Blanks",
+    "question": "With an increase in nuclear charge, the atomic size in a period ______.",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Remains same",
+      "Doubles"
+    ],
+    "answer": 1,
+    "hint": "Higher effective nuclear charge pulls the outer shell closer to the nucleus.",
+    "explanation": "Across a period from left to right, increasing nuclear charge pulls electrons closer, so atomic size decreases."
+  },
+  {
+    "id": 156,
+    "tag": "Fill in the Blanks",
+    "question": "At absolute zero temperature, the entropy of a crystalline substance is ______.",
+    "options": [
+      "Zero",
+      "Infinite",
+      "Unity",
+      "Negative"
+    ],
+    "answer": 0,
+    "hint": "At 0 K, particles in a perfect crystal are completely ordered.",
+    "explanation": "By the Third Law of Thermodynamics, the entropy of a perfectly crystalline substance at 0 K is zero."
+  },
+  {
+    "id": 157,
+    "tag": "Fill in the Blanks",
+    "question": "Dumas method is used for the estimation of ______.",
+    "options": [
+      "Nitrogen (N)",
+      "Carbon (C)",
+      "Sulphur (S)",
+      "Chlorine (Cl)"
+    ],
+    "answer": 0,
+    "hint": "In this method, an organic compound is heated with CuO to measure the volume of N₂ gas evolved.",
+    "explanation": "The Dumas method is used for the quantitative estimation of nitrogen (N) in organic compounds."
+  },
+  {
+    "id": 158,
+    "tag": "Fill in the Blanks",
+    "question": "The general formula of alkynes is ______.",
+    "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙHₙ"
+    ],
+    "answer": 2,
+    "hint": "Write the general formula for unsaturated hydrocarbons containing a triple bond.",
+    "explanation": "Hydrocarbons belonging to the alkyne homologous series have the general formula CₙH₂ₙ₋₂."
+  },
+  {
+    "id": 159,
+    "tag": "True / False",
+    "question": "A chemical change is represented with the help of chemical formulae in a chemical equation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Writing reactants and products using symbols and formulae constitutes a chemical equation.",
+    "explanation": "A chemical equation concisely represents a chemical reaction using the symbols and chemical formulae of reactants and products. The statement is True."
+  },
+  {
+    "id": 160,
+    "tag": "True / False",
+    "question": "Neutrons revolve around the nucleus in orbits.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Which negatively charged particles revolve around the nucleus in orbits?",
+    "explanation": "Neutrons remain inside the nucleus, whereas electrons revolve around the nucleus in orbits. The statement is False."
+  },
+  {
+    "id": 161,
+    "tag": "True / False",
+    "question": "There is no difference between an orbit and an orbital.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "An orbit is a 2D circular path, whereas an orbital is a 3D region of electron probability.",
+    "explanation": "An orbit is a two-dimensional planar path in Bohr's model, while an orbital is a three-dimensional region in quantum mechanics; they are distinctly different. The statement is False."
+  },
+  {
+    "id": 162,
+    "tag": "True / False",
+    "question": "Covalent compounds are generally soluble in water.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "hint": "Do non-polar covalent compounds dissolve better in organic solvents or in water?",
+    "explanation": "Most covalent compounds are non-polar and therefore generally insoluble in water (though soluble in organic solvents like benzene and ether). The statement is False."
+  },
+  {
+    "id": 163,
+    "tag": "True / False",
+    "question": "The total energy of an isolated system always remains constant.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "Neither energy nor matter can cross the boundary of an isolated system.",
+    "explanation": "According to the First Law of Thermodynamics, the total energy of an isolated system is conserved (remains constant). The statement is True."
+  },
+  {
+    "id": 164,
+    "tag": "True / False",
+    "question": "Aromatic compounds undergo electrophilic substitution reactions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "hint": "The delocalised π-electron cloud in a benzene ring attracts electrophiles.",
+    "explanation": "Because of their high π-electron density, aromatic compounds characteristically undergo electrophilic substitution reactions. The statement is True."
+  },
+  {
+    "id": 165,
+    "tag": "One Word / Sentence",
+    "question": "Name the scientist who gave the Law of Multiple Proportions.",
+    "options": [
+      "John Dalton",
+      "Joseph Proust",
+      "Antoine Lavoisier",
+      "Amedeo Avogadro"
+    ],
+    "answer": 0,
+    "hint": "English scientist who proposed the atomic theory in 1803.",
+    "explanation": "The Law of Multiple Proportions was proposed by John Dalton in 1803."
+  },
+  {
+    "id": 166,
+    "tag": "One Word / Sentence",
+    "question": "What are atoms having the same atomic number but different mass numbers called?",
+    "options": [
+      "Isotopes",
+      "Isobars",
+      "Isotones",
+      "Isomers"
+    ],
+    "answer": 0,
+    "hint": "For example, protium, deuterium, and tritium of hydrogen.",
+    "explanation": "Atoms of the same element having the same atomic number (Z) but different mass numbers (A) are called isotopes."
+  },
+  {
+    "id": 167,
+    "tag": "One Word / Sentence",
+    "question": "Between nitrogen and oxygen, which one has an electron gain enthalpy close to zero?",
+    "options": [
+      "Nitrogen (N)",
+      "Oxygen (O)",
+      "Both",
+      "Neither"
+    ],
+    "answer": 0,
+    "hint": "Nitrogen (1s² 2s² 2p³) has an exactly half-filled 2p subshell.",
+    "explanation": "Due to the extra stability of its half-filled 2p³ subshell, Nitrogen (N) has an electron gain enthalpy nearly equal to zero."
+  },
+  {
+    "id": 168,
+    "tag": "One Word / Sentence",
+    "question": "Name the bond formed by s–s overlapping.",
+    "options": [
+      "Sigma (σ) bond",
+      "Pi (π) bond",
+      "Coordinate bond",
+      "Metallic bond"
+    ],
+    "answer": 0,
+    "hint": "Axial overlap of two spherical s-orbitals along the internuclear axis.",
+    "explanation": "Axial overlapping of two s-orbitals always produces a sigma (σ) bond."
+  },
+  {
+    "id": 169,
+    "tag": "One Word / Sentence",
+    "question": "By what name is the reaction of benzene with an alkyl halide in the presence of anhydrous AlCl₃ known?",
+    "options": [
+      "Friedel-Crafts alkylation reaction",
+      "Friedel-Crafts acylation reaction",
+      "Wurtz-Fittig reaction",
+      "Sandmeyer reaction"
+    ],
+    "answer": 0,
+    "hint": "This reaction introduces an alkyl group (–R) onto the benzene ring.",
+    "explanation": "The reaction of benzene with an alkyl halide (R–X) in the presence of anhydrous AlCl₃ is known as the Friedel-Crafts alkylation reaction."
+  }
+]
