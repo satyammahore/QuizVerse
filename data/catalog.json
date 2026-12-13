@@ -1,0 +1,540 @@
+{
+  "subjects": [
+    {
+      "id": "english",
+      "title": "English",
+      "icon": "📘",
+      "subtitle": "Previous Year Grammar • Fill in the Blanks & Do as Directed",
+      "categories": [
+        {
+          "id": "eng-pyq",
+          "tag": "Board Exam Special",
+          "title": "Previous Year Objective",
+          "subtitle": "Part A (Fill in the Blanks) & Part B (Do as Directed)",
+          "quizzes": [
+            {
+              "id": "part-a",
+              "tag": "Part A",
+              "title": "Fill in the Blanks",
+              "subtitle": "MCQ Practice • Hints & Explanations",
+              "modes": [
+                {
+                  "id": "mcq",
+                  "label": "MCQ Quiz",
+                  "file": "data/english/part-a-mcq.json",
+                  "inputType": "mcq"
+                }
+              ]
+            },
+            {
+              "id": "part-b",
+              "tag": "Part B",
+              "title": "Do as Directed",
+              "subtitle": "MCQ + Type Answer • Hints & Explanations",
+              "modes": [
+                {
+                  "id": "mcq",
+                  "label": "MCQ Quiz",
+                  "file": "data/english/part-b-mcq.json",
+                  "inputType": "mcq"
+                },
+                {
+                  "id": "type",
+                  "label": "✍️ Type Answer",
+                  "file": "data/english/part-b-type.json",
+                  "inputType": "type"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hindi",
+      "title": "हिन्दी (Hindi)",
+      "icon": "📙",
+      "subtitle": "पिछले वर्षों के प्रश्न • आरोह, वितान एवं व्याकरण",
+      "categories": [
+        {
+          "id": "hin-pyq",
+          "tag": "बोर्ड परीक्षा विशेष",
+          "title": "Previous Years Question",
+          "subtitle": "1. आरोह • 2. वितान • 3. व्याकरण",
+          "sections": [
+            {
+              "id": "hin-aaroh",
+              "tag": "भाग 1",
+              "title": "आरोह (Aaroh)",
+              "subtitle": "काव्य खंड एवं गद्य खंड • MCQ और सही जोड़ी",
+              "quizzes": [
+                {
+                  "id": "aaroh-mcq",
+                  "tag": "वस्तुनिष्ठ",
+                  "title": "आरोह — MCQ अभ्यास",
+                  "subtitle": "सही विकल्प • सत्य/असत्य • रिक्त स्थान",
+                  "modes": [
+                    {
+                      "id": "mcq",
+                      "label": "MCQ अभ्यास",
+                      "file": "data/hindi/aaroh-mcq.json",
+                      "inputType": "mcq"
+                    }
+                  ]
+                },
+                {
+                  "id": "aaroh-match",
+                  "tag": "मिलान",
+                  "title": "आरोह — सही जोड़ी (Match the Column)",
+                  "subtitle": "स्तंभ 'अ' से स्तंभ 'ब' का मिलान करें",
+                  "modes": [
+                    {
+                      "id": "matching",
+                      "label": "सही जोड़ी",
+                      "file": "data/hindi/aaroh-matching.json",
+                      "inputType": "matching"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hin-vitan",
+              "tag": "भाग 2",
+              "title": "वितान (Vitan)",
+              "subtitle": "पूरक पाठ्यपुस्तक • MCQ और सही जोड़ी",
+              "quizzes": [
+                {
+                  "id": "vitan-mcq",
+                  "tag": "वस्तुनिष्ठ",
+                  "title": "वितान — MCQ अभ्यास",
+                  "subtitle": "सही विकल्प • सत्य/असत्य • रिक्त स्थान",
+                  "modes": [
+                    {
+                      "id": "mcq",
+                      "label": "MCQ अभ्यास",
+                      "file": "data/hindi/vitan-mcq.json",
+                      "inputType": "mcq"
+                    }
+                  ]
+                },
+                {
+                  "id": "vitan-match",
+                  "tag": "मिलान",
+                  "title": "वितान — सही जोड़ी (Match the Column)",
+                  "subtitle": "स्तंभ 'अ' से स्तंभ 'ब' का मिलान करें",
+                  "modes": [
+                    {
+                      "id": "matching",
+                      "label": "सही जोड़ी",
+                      "file": "data/hindi/vitan-matching.json",
+                      "inputType": "matching"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hin-vyakaran",
+              "tag": "भाग 3",
+              "title": "व्याकरण (Vyakaran)",
+              "subtitle": "काव्य बोध एवं भाषा बोध • MCQ और सही जोड़ी",
+              "quizzes": [
+                {
+                  "id": "vyakaran-mcq",
+                  "tag": "वस्तुनिष्ठ",
+                  "title": "व्याकरण — MCQ अभ्यास",
+                  "subtitle": "सही विकल्प • सत्य/असत्य • रिक्त स्थान",
+                  "modes": [
+                    {
+                      "id": "mcq",
+                      "label": "MCQ अभ्यास",
+                      "file": "data/hindi/vyakaran-mcq.json",
+                      "inputType": "mcq"
+                    }
+                  ]
+                },
+                {
+                  "id": "vyakaran-match",
+                  "tag": "मिलान",
+                  "title": "व्याकरण — सही जोड़ी (Match the Column)",
+                  "subtitle": "स्तंभ 'अ' से स्तंभ 'ब' का मिलान करें",
+                  "modes": [
+                    {
+                      "id": "matching",
+                      "label": "सही जोड़ी",
+                      "file": "data/hindi/vyakaran-matching.json",
+                      "inputType": "matching"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths",
+      "title": "Maths (गणित)",
+      "icon": "📐",
+      "subtitle": "Previous Year Objective • Hindi & English Medium",
+      "categories": [
+        {
+          "id": "maths-hn-pyq",
+          "tag": "हिन्दी माध्यम",
+          "title": "[HN] Previous year objective",
+          "subtitle": "वस्तुनिष्ठ प्रश्न (MCQ) एवं सही जोड़ी (Matching)",
+          "quizzes": [
+            {
+              "id": "maths-hn-mcq",
+              "tag": "वस्तुनिष्ठ",
+              "title": "MCQs अभ्यास (Hindi Medium)",
+              "subtitle": "सही विकल्प • सत्य/असत्य • रिक्त स्थान • एक वाक्य",
+              "modes": [
+                {
+                  "id": "mcq",
+                  "label": "MCQ अभ्यास",
+                  "file": "data/maths/hn_mcq.json",
+                  "inputType": "mcq"
+                }
+              ]
+            },
+            {
+              "id": "maths-hn-match",
+              "tag": "मिलान",
+              "title": "सही जोड़ी (Match the Column)",
+              "subtitle": "स्तंभ 'अ' से स्तंभ 'ब' का सही मिलान करें",
+              "modes": [
+                {
+                  "id": "matching",
+                  "label": "सही जोड़ी",
+                  "file": "data/maths/hn_matching.json",
+                  "inputType": "matching"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maths-en-pyq",
+          "tag": "English Medium",
+          "title": "[EN] Previous year objective",
+          "subtitle": "Objective Questions (MCQ) & Match the Column",
+          "quizzes": [
+            {
+              "id": "maths-en-mcq",
+              "tag": "Objective",
+              "title": "MCQs Practice (English Medium)",
+              "subtitle": "MCQs • True/False • Fill in the Blanks • One Word",
+              "modes": [
+                {
+                  "id": "mcq",
+                  "label": "MCQ Quiz",
+                  "file": "data/maths/en_mcq.json",
+                  "inputType": "mcq"
+                }
+              ]
+            },
+            {
+              "id": "maths-en-match",
+              "tag": "Matching",
+              "title": "Match the Column",
+              "subtitle": "Match Column A with the correct items in Column B",
+              "modes": [
+                {
+                  "id": "matching",
+                  "label": "Match the Column",
+                  "file": "data/maths/en_matching.json",
+                  "inputType": "matching"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "Physics (भौतिक विज्ञान)",
+      "icon": "⚛️",
+      "subtitle": "Previous Year Papers • Hindi & English Medium",
+      "categories": [
+        {
+          "id": "phy-hn-pyq",
+          "tag": "हिन्दी माध्यम",
+          "title": "[Hindi] previous year paper",
+          "subtitle": "वस्तुनिष्ठ प्रश्न (MCQ) एवं सही जोड़ी (Matching)",
+          "quizzes": [
+            {
+              "id": "phy-hn-mcq",
+              "tag": "वस्तुनिष्ठ",
+              "title": "भौतिकी — MCQ अभ्यास",
+              "subtitle": "सही विकल्प • सत्य/असत्य • रिक्त स्थान • एक वाक्य",
+              "modes": [
+                {
+                  "id": "mcq",
+                  "label": "MCQ अभ्यास",
+                  "file": "data/physics/phy_mcq.json",
+                  "inputType": "mcq"
+                }
+              ]
+            },
+            {
+              "id": "phy-hn-match",
+              "tag": "मिलान",
+              "title": "भौतिकी — सही जोड़ी (Matching)",
+              "subtitle": "स्तंभ 'अ' से स्तंभ 'ब' का सही मिलान करें",
+              "modes": [
+                {
+                  "id": "matching",
+                  "label": "सही जोड़ी",
+                  "file": "data/physics/phy_matching.json",
+                  "inputType": "matching"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phy-en-pyq",
+          "tag": "English Medium",
+          "title": "[ English ] previous year paper",
+          "subtitle": "Objective Questions (MCQ) & Match the Column",
+          "quizzes": [
+            {
+              "id": "phy-en-mcq",
+              "tag": "Objective",
+              "title": "Physics — MCQ Practice",
+              "subtitle": "MCQs • True/False • Fill in the Blanks • One Word",
+              "modes": [
+                {
+                  "id": "mcq",
+                  "label": "MCQ Quiz",
+                  "file": "data/physics/phyEN_mcq.json",
+                  "inputType": "mcq"
+                }
+              ]
+            },
+            {
+              "id": "phy-en-match",
+              "tag": "Matching",
+              "title": "Physics — Match the Column",
+              "subtitle": "Match Column A with the correct items in Column B",
+              "modes": [
+                {
+                  "id": "matching",
+                  "label": "Match the Column",
+                  "file": "data/physics/phyEN_matching.json",
+                  "inputType": "matching"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "title": "Chemistry (रसायन विज्ञान)",
+      "icon": "🧪",
+      "subtitle": "Previous Year Papers & Part-1 Chapter-wise Practice",
+      "categories": [
+        {
+          "id": "chem-hn-pyq",
+          "tag": "हिन्दी माध्यम",
+          "title": "[Hindi] previous year paper",
+          "subtitle": "वस्तुनिष्ठ प्रश्न (MCQ) एवं सही जोड़ी (Matching)",
+          "quizzes": [
+            {
+              "id": "chem-hn-mcq",
+              "tag": "वस्तुनिष्ठ",
+              "title": "रसायन — MCQ अभ्यास",
+              "subtitle": "सही विकल्प • सत्य/असत्य • रिक्त स्थान • एक वाक्य",
+              "modes": [
+                {
+                  "id": "mcq",
+                  "label": "MCQ अभ्यास",
+                  "file": "data/chemistry/chem_mcq.json",
+                  "inputType": "mcq"
+                }
+              ]
+            },
+            {
+              "id": "chem-hn-match",
+              "tag": "मिलान",
+              "title": "रसायन — सही जोड़ी (Matching)",
+              "subtitle": "स्तंभ 'अ' से स्तंभ 'ब' का सही मिलान करें",
+              "modes": [
+                {
+                  "id": "matching",
+                  "label": "सही जोड़ी",
+                  "file": "data/chemistry/chem_matching.json",
+                  "inputType": "matching"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-en-pyq",
+          "tag": "English Medium",
+          "title": "[ English ] previous year paper",
+          "subtitle": "Objective Questions (MCQ) & Match the Column",
+          "quizzes": [
+            {
+              "id": "chem-en-mcq",
+              "tag": "Objective",
+              "title": "Chemistry — MCQ Practice",
+              "subtitle": "MCQs • True/False • Fill in the Blanks • One Word",
+              "modes": [
+                {
+                  "id": "mcq",
+                  "label": "MCQ Quiz",
+                  "file": "data/chemistry/chemEN_mcq.json",
+                  "inputType": "mcq"
+                }
+              ]
+            },
+            {
+              "id": "chem-en-match",
+              "tag": "Matching",
+              "title": "Chemistry — Match the Column",
+              "subtitle": "Match Column A with the correct items in Column B",
+              "modes": [
+                {
+                  "id": "matching",
+                  "label": "Match the Column",
+                  "file": "data/chemistry/chemEN_matching.json",
+                  "inputType": "matching"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem-hn-part1",
+          "tag": "हिन्दी माध्यम • भाग 1",
+          "title": "[Hindi] Part-1 chemistry",
+          "subtitle": "अध्यायवार MCQs (Chapter 1–6) एवं सही जोड़ी",
+          "sections": [
+            {
+              "id": "chem-part1-all-mcq",
+              "tag": "अध्याय 1 से 6",
+              "title": "All chapter MCQ",
+              "subtitle": "Part-1 के सभी 6 अध्यायों के वस्तुनिष्ठ प्रश्न",
+              "quizzes": [
+                {
+                  "id": "chem-ch-1",
+                  "tag": "अध्याय 1",
+                  "title": "Chapter 1 — MCQs",
+                  "subtitle": "वस्तुनिष्ठ प्रश्न • Hints & Explanations",
+                  "modes": [
+                    {
+                      "id": "mcq",
+                      "label": "MCQ अभ्यास",
+                      "file": "data/chemistry/chem_ch-1.json",
+                      "inputType": "mcq"
+                    }
+                  ]
+                },
+                {
+                  "id": "chem-ch-2",
+                  "tag": "अध्याय 2",
+                  "title": "Chapter 2 — MCQs",
+                  "subtitle": "वस्तुनिष्ठ प्रश्न • Hints & Explanations",
+                  "modes": [
+                    {
+                      "id": "mcq",
+                      "label": "MCQ अभ्यास",
+                      "file": "data/chemistry/chem_ch-2.json",
+                      "inputType": "mcq"
+                    }
+                  ]
+                },
+                {
+                  "id": "chem-ch-3",
+                  "tag": "अध्याय 3",
+                  "title": "Chapter 3 — MCQs",
+                  "subtitle": "वस्तुनिष्ठ प्रश्न • Hints & Explanations",
+                  "modes": [
+                    {
+                      "id": "mcq",
+                      "label": "MCQ अभ्यास",
+                      "file": "data/chemistry/chem_ch-3.json",
+                      "inputType": "mcq"
+                    }
+                  ]
+                },
+                {
+                  "id": "chem-ch-4",
+                  "tag": "अध्याय 4",
+                  "title": "Chapter 4 — MCQs",
+                  "subtitle": "वस्तुनिष्ठ प्रश्न • Hints & Explanations",
+                  "modes": [
+                    {
+                      "id": "mcq",
+                      "label": "MCQ अभ्यास",
+                      "file": "data/chemistry/chem_ch-4.json",
+                      "inputType": "mcq"
+                    }
+                  ]
+                },
+                {
+                  "id": "chem-ch-5",
+                  "tag": "अध्याय 5",
+                  "title": "Chapter 5 — MCQs",
+                  "subtitle": "वस्तुनिष्ठ प्रश्न • Hints & Explanations",
+                  "modes": [
+                    {
+                      "id": "mcq",
+                      "label": "MCQ अभ्यास",
+                      "file": "data/chemistry/chem_ch-5.json",
+                      "inputType": "mcq"
+                    }
+                  ]
+                },
+                {
+                  "id": "chem-ch-6",
+                  "tag": "अध्याय 6",
+                  "title": "Chapter 6 — MCQs",
+                  "subtitle": "वस्तुनिष्ठ प्रश्न • Hints & Explanations",
+                  "modes": [
+                    {
+                      "id": "mcq",
+                      "label": "MCQ अभ्यास",
+                      "file": "data/chemistry/chem_ch-6.json",
+                      "inputType": "mcq"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "chem-part1-all-match",
+              "tag": "मिलान अभ्यास",
+              "title": "All chapter matching",
+              "subtitle": "Part-1 रसायन विज्ञान की संपूर्ण सही जोड़ी",
+              "quizzes": [
+                {
+                  "id": "chem-prt1-matching",
+                  "tag": "Part-1 Matching",
+                  "title": "Part-1 Chemistry — सही जोड़ी",
+                  "subtitle": "स्तंभ 'अ' से स्तंभ 'ब' का सही मिलान करें",
+                  "modes": [
+                    {
+                      "id": "matching",
+                      "label": "सही जोड़ी",
+                      "file": "data/chemistry/chem_prt-1_matching.json",
+                      "inputType": "matching"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
