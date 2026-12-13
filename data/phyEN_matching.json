@@ -1,0 +1,226 @@
+[
+  {
+    "id": 1,
+    "question": "Match the Column (Part 1 — Mechanics & Equations of Motion):",
+    "pairs": [
+      {
+        "left": "Force",
+        "right": "[MLT⁻²]"
+      },
+      {
+        "left": "Momentum",
+        "right": "[MLT⁻¹]"
+      },
+      {
+        "left": "First equation of motion",
+        "right": "v = u + at"
+      },
+      {
+        "left": "Second equation of motion",
+        "right": "S = ut + (1/2)at²"
+      },
+      {
+        "left": "Universal gravitational constant (G)",
+        "right": "[M⁻¹L³T⁻²]"
+      },
+      {
+        "left": "Gravitational acceleration (g)",
+        "right": "[M⁰LT⁻²]"
+      }
+    ],
+    "hint": "Recall the dimensional formulae of force, momentum, and gravitational constant along with standard kinematic equations.",
+    "explanation": "Force = [MLT⁻²], Momentum = [MLT⁻¹], First equation of motion = v = u + at, Second equation = S = ut + (1/2)at², Universal gravitational constant G = [M⁻¹L³T⁻²], and Gravitational acceleration g = [M⁰LT⁻²]."
+  },
+  {
+    "id": 2,
+    "question": "Match the Column (Part 2 — Friction, Circular Motion & Properties of Matter):",
+    "pairs": [
+      {
+        "left": "Coefficient of static friction",
+        "right": "μ_s = tan θ (or F_s/R)"
+      },
+      {
+        "left": "Centripetal acceleration",
+        "right": "v² / r"
+      },
+      {
+        "left": "Power",
+        "right": "F · v (Rate of doing work)"
+      },
+      {
+        "left": "Young's modulus",
+        "right": "Y = MgL / (πr²l)"
+      },
+      {
+        "left": "Coefficient of viscosity",
+        "right": "η ∝ 1 / (dv/dx)"
+      },
+      {
+        "left": "Time period of simple pendulum",
+        "right": "T = 2π√(l/g)"
+      }
+    ],
+    "hint": "Match the standard formulas for centripetal acceleration, Young's modulus, and the time period of a simple pendulum.",
+    "explanation": "Coefficient of static friction μ_s = tan θ, Centripetal acceleration = v²/r, Power = F · v, Young's modulus Y = MgL/(πr²l), Coefficient of viscosity η ∝ 1/(dv/dx), and Time period of simple pendulum T = 2π√(l/g)."
+  },
+  {
+    "id": 3,
+    "question": "Match the Column (Part 3 — Impulse, Energy, Collision & Retardation):",
+    "pairs": [
+      {
+        "left": "Impulse of force",
+        "right": "F × Δt (Change in linear momentum)"
+      },
+      {
+        "left": "Energy",
+        "right": "Ability of doing work"
+      },
+      {
+        "left": "Inelastic collision",
+        "right": "Loss of energy"
+      },
+      {
+        "left": "Frictional force",
+        "right": "Opposing / Non-conservative force"
+      },
+      {
+        "left": "Velocity at maximum height (vertical projection)",
+        "right": "Zero"
+      },
+      {
+        "left": "Unit of retardation",
+        "right": "metre/second² (m/s²)"
+      }
+    ],
+    "hint": "Focus on the definition of impulse, energy change in inelastic collisions, and the SI unit of retardation.",
+    "explanation": "Impulse of force = F × Δt, Energy = Ability of doing work, Loss of energy occurs in inelastic collision, Frictional force = Non-conservative force, Vertical velocity at maximum height = Zero, and Unit of retardation = m/s²."
+  },
+  {
+    "id": 4,
+    "question": "Match the Column (Part 4 — Rotational Motion, Units & Oscillations):",
+    "pairs": [
+      {
+        "left": "Rotational kinetic energy",
+        "right": "(1/2)Iω²"
+      },
+      {
+        "left": "Angular momentum",
+        "right": "Iω"
+      },
+      {
+        "left": "Luminous intensity",
+        "right": "Candela"
+      },
+      {
+        "left": "Average acceleration (ā)",
+        "right": "Δv / Δt"
+      },
+      {
+        "left": "PV^γ (Adiabatic process)",
+        "right": "Constant"
+      },
+      {
+        "left": "Hertz (Hz)",
+        "right": "Oscillation per second"
+      }
+    ],
+    "hint": "Recall formulas involving moment of inertia (I) and angular velocity (ω) along with fundamental SI units.",
+    "explanation": "Rotational kinetic energy = (1/2)Iω², Angular momentum = Iω, SI unit of luminous intensity = Candela, Average acceleration = Δv/Δt, PV^γ = Constant in an adiabatic process, and Hertz = Oscillation per second."
+  },
+  {
+    "id": 5,
+    "question": "Match the Column (Part 5 — Work, Viscosity & Heat Transfer):",
+    "pairs": [
+      {
+        "left": "Work",
+        "right": "Force × Displacement (Scalar)"
+      },
+      {
+        "left": "Solid angle",
+        "right": "Steradian"
+      },
+      {
+        "left": "Instantaneous velocity",
+        "right": "dx / dt"
+      },
+      {
+        "left": "Maximum speed of car on level circular turn",
+        "right": "√(μ_s Rg)"
+      },
+      {
+        "left": "Viscous force (Stokes' law)",
+        "right": "6πηrv"
+      },
+      {
+        "left": "Rate of heat flow",
+        "right": "KA(T_C − T_D) / L"
+      }
+    ],
+    "hint": "Match Stokes' viscous force formula, maximum safe speed on a circular road, and thermal conduction equation.",
+    "explanation": "Work = Force × Displacement, Unit of solid angle = Steradian, Instantaneous velocity = dx/dt, Maximum speed on circular turn = √(μ_s Rg), Viscous force = 6πηrv, and Rate of heat flow = KA(T_C − T_D)/L."
+  },
+  {
+    "id": 6,
+    "question": "Match the Column (Part 6 — Thermodynamics, Fluid Mechanics & Surface Tension):",
+    "pairs": [
+      {
+        "left": "Molar specific heat capacity of solids",
+        "right": "3R"
+      },
+      {
+        "left": "Gravitational potential energy",
+        "right": "mgh"
+      },
+      {
+        "left": "1 Calorie",
+        "right": "4.2 Joule (4.186 J)"
+      },
+      {
+        "left": "Bulk modulus",
+        "right": "K = −PV / ΔV"
+      },
+      {
+        "left": "Pressure at depth h due to liquid column",
+        "right": "P = hdg"
+      },
+      {
+        "left": "Surface tension",
+        "right": "T = F / l"
+      }
+    ],
+    "hint": "Recall Dulong-Petit law (3R), hydrostatic pressure formula, and surface tension definition.",
+    "explanation": "Molar specific heat of solids = 3R, Gravitational P.E. = mgh, 1 Calorie ≈ 4.2 Joule, Bulk modulus K = −PV/ΔV, Pressure at depth h = hdg, and Surface tension T = F/l."
+  },
+  {
+    "id": 7,
+    "question": "Match the Column (Part 7 — Torque, Kinetic Energy & Moment of Inertia):",
+    "pairs": [
+      {
+        "left": "Torque",
+        "right": "τ = r × F"
+      },
+      {
+        "left": "Increase in P.E. in vertical circular motion",
+        "right": "2mgr"
+      },
+      {
+        "left": "Relation between momentum and kinetic energy",
+        "right": "P = √(2mK)"
+      },
+      {
+        "left": "Acceleration",
+        "right": "Rate of change of velocity"
+      },
+      {
+        "left": "Unit of plane angle",
+        "right": "Radian"
+      },
+      {
+        "left": "Moment of inertia",
+        "right": "I = mr² (or ∑m_i r_i²)"
+      }
+    ],
+    "hint": "Match the vector formula for torque, momentum-kinetic energy relation, and moment of inertia formula.",
+    "explanation": "Torque τ = r × F, Increase in potential energy from lowest to highest point = 2mgr, Momentum P = √(2mK), Acceleration = Rate of change of velocity, Unit of plane angle = Radian, and Moment of inertia I = mr²."
+  }
+]
